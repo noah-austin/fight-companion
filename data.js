@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "November 19, 2026";
+const ANALYSIS_STAMP = "November 22, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -148,7 +148,7 @@ Object.assign(FIGHTERS, {
       "Stopped former champion Jan Blachowicz in round one in August",
       "Young and still getting better"],
     weaknesses: ["First five-round main event", "Has never faced anyone as chaotic as Prochazka"],
-    history: "An unbeaten light heavyweight who announced himself by stopping former champion Jan Blachowicz in the first round in Belgrade in August. He's already in the division's top five. Beating Procházka would make him a title contender at 29." },
+    history: "An unbeaten light heavyweight who announced himself by stopping former champion Jan Blachowicz in the first round in Belgrade in August. He's already in the division's top five. On Nov 21 in Doha he knocked Procházka out at 4:58 of round two, moving to 12-0." },
   aljamainsterling: { name: "Aljamain Sterling", ht: 67, reach: 71, nick: "", country: "USA", style: "Grappler — relentless wrestling and back-takes", strengths: [
       "Former UFC bantamweight champion",
       "Elite at taking the back and keeping it",
@@ -255,6 +255,18 @@ Object.assign(FIGHTERS, {
       "Submitted his last opponent at UFC 328 in May"],
     weaknesses: ["Only loss was a knockout, to Jason Jackson in 2023", "Has never faced a UFC striker this good"],
     history: "A Ukrainian former Bellator welterweight champion who stepped away from MMA to help defend his country, then came back and kept winning. He's 2-0 in the UFC, most recently with a submission at UFC 328. Beating Garry would make him a contender." },
+  kylerphillips: { name: "Kyler Phillips", ht: 68, reach: 72, nick: "The Matrix", country: "USA", style: "Creative, flashy striker with good grappling", strengths: [
+      "Beat Song Yadong in 2021 — talent was never the question",
+      "Three-inch reach edge",
+      "Experienced: 10 UFC fights"],
+    weaknesses: ["Lost three straight, most recently to Charles Jourdain in April"],
+    history: "An American bantamweight from the MMA Lab who looked like a future contender after beating Song Yadong in 2021, but he's lost his last three, including decisions to Vinicius Oliveira and Charles Jourdain. He needs this one badly." },
+  ethynewing: { name: "Ethyn Ewing", ht: 68, reach: 69, nick: "The Professor Finesser", country: "USA", style: "Knockout puncher with sharp timing", strengths: [
+      "10-fight win streak",
+      "Eight knockouts in 10 wins",
+      "Took his UFC debut on 48 hours' notice and won"],
+    weaknesses: ["Only two UFC fights", "First time on a numbered-event main card"],
+    history: "A young American bantamweight who won a regional title, then took a UFC debut against Malcolm Wellmaker on two days' notice at UFC 322 and won. He knocked out Rafael Estevam in round three in April. A win over a name like Phillips would push him toward the rankings." },
 });
 
 /* ============ MATCHUP NOTES — main-card fights on current cards ============ */
@@ -289,6 +301,8 @@ Object.assign(MATCHUPS, {
     note: "A legend fighting for his career against a young knockout puncher. Adesanya is the taller man with a seven-inch reach edge and still has some of the best striking skills the division has seen — but he's lost four straight, the last by knockout. Magomedov has 12 knockouts in 17 wins and comes forward hunting the finish. If Adesanya can keep him at the end of his jab, the old master wins; if Magomedov drags him into a firefight, it could be a sad night." },
   "ianmachadogarry|yaroslavamosov": { odds: "Garry -145, Amosov +125 — Garry opened -185",
     note: "Slick striker vs suffocating wrestler. Garry is long, quick and likes to pick opponents apart from the outside. Amosov, the former Bellator champion, has lost once in 31 fights and wants to take Garry down and grind. If Garry keeps it standing, he's the favorite for a reason; if Amosov gets his hands on him early, this could get ugly for the Irishman." },
+  "ethynewing|kylerphillips": { odds: "Lines not posted at write-up time",
+    note: "A rising knockout artist against a skilled veteran who needs a win. Ewing has won 10 in a row, eight of his wins by knockout, and took his UFC debut on two days' notice. Phillips is a slick, creative striker who once beat Song Yadong, but he's lost three straight. Ewing's power vs Phillips's experience and three-inch reach edge." },
 });
 
 /* ============ EVENT META — which fights are the main card ============ */
@@ -300,7 +314,7 @@ EVENT_META.push(
     note: "<b>Ciryl Gane kept the heavyweight belt, edging Josh Hokit 48-47 on all three cards</b> — he survived an early onslaught and landed 237 significant strikes, a UFC heavyweight record. <b>Kayla Harrison submitted Amanda Nunes</b> with a rear-naked choke in round four to keep the women's bantamweight title. Caio Borralho out-pointed Yousri Belgaroui, Kevin Holland and Uros Medic fought to a majority draw, and in the night's big upset Luis Gurule (a +650 underdog) beat Bilal Hasan by split decision. On the prelims, <b>Stephen \"Wonderboy\" Thompson retired in style</b>, knocking out Charles Radtke with a spinning kick in round three.",
     mainCard: ["cirylgane|joshhokit", "amandanunes|kaylaharrison", "caioborralho|yousribelgaroui", "kevinholland|urosmedic", "bilalhasan|luisgurule"] },
   { match: ["prochazka vs. stirling", "prochazka vs stirling", "procházka vs. stirling"], titles: "",
-    note: "Nov 21 at ABHA Arena in Doha, Qatar — an early one for US fans (main card 1 p.m. ET on Paramount+). Former light heavyweight champion Jiří Procházka meets unbeaten Navajo Stirling over five rounds. Former bantamweight champ Aljamain Sterling vs Argentine knockout artist Kevin Vallejos is the co-main, with Kyoji Horiguchi vs Asu Almabayev, Dan Hooker vs Brian Ortega and Jared Cannonier vs Ikram Aliskerov also on the main card.",
+    note: "<b>Navajo Stirling knocked out Jiří Procházka with a right hand at 4:58 of round two</b> — still unbeaten at 12-0, and now the biggest name on his record. <b>Kevin Vallejos out-pointed former champion Aljamain Sterling</b> (30-27, 30-27, 29-28) in the co-main. Kyoji Horiguchi held off Asu Almabayev's grappling to win a decision, Ikram Aliskerov swept the cards against Jared Cannonier, and <b>Dan Hooker snapped his skid against Brian Ortega — who announced his retirement afterward</b>.",
     mainCard: ["jiriprochazka|navajostirling", "aljamainsterling|kevinvallejos", "asualmabayev|kyojihoriguchi", "brianortega|danhooker", "ikramaliskerov|jaredcannonier"] },
   { match: ["ufc 335", "oliveira vs. lopes", "oliveira vs lopes"], titles: "",
     note: "Dec 12 at T-Mobile Arena, Las Vegas — free on Paramount+, no pay-per-view. Charles Oliveira defends the BMF belt (a just-for-fun title for the sport's most exciting fighters) against Diego Lopes, and former two-division champ Alex Pereira takes on heavyweight slugger Sergei Pavlovich. Also on the main card: Brandon Moreno vs Charles Johnson and bantamweights Kyler Phillips vs Ethyn Ewing. (Joe Pyfer vs Bo Nickal was moved off this card to a February event in Cleveland.)",
@@ -311,13 +325,6 @@ EVENT_META.push(
 (function () {
   const F = (weight, n1, r1, n2, r2) => ({ weight, f1: { name: n1, record: r1, winner: false }, f2: { name: n2, record: r2, winner: false }, done: false, live: false });
   FALLBACK_EVENTS.push(
-    { name: "UFC Fight Night: Procházka vs. Stirling", date: "2026-11-21T18:00Z", venue: "ABHA Arena, Doha", fights: [
-      F("Light Heavyweight", "Jiří Procházka", "32-6-1", "Navajo Stirling", "11-0-0"),
-      F("Featherweight", "Aljamain Sterling", "", "Kevin Vallejos", "18-1-0"),
-      F("Flyweight", "Kyoji Horiguchi", "36-6-0", "Asu Almabayev", "24-3-0"),
-      F("Lightweight", "Dan Hooker", "", "Brian Ortega", "16-5-0"),
-      F("Middleweight", "Ikram Aliskerov", "", "Jared Cannonier", "")
-    ]},
     { name: "UFC Fight Night: Adesanya vs. Magomedov", date: "2026-12-05T18:00Z", venue: "Riyadh, Saudi Arabia", fights: [
       F("Middleweight", "Israel Adesanya", "24-6-0", "Shara Magomedov", "17-1-0"),
       F("Welterweight", "Ian Machado Garry", "", "Yaroslav Amosov", "30-1-0")
@@ -338,8 +345,8 @@ DIVISIONS.men = [
     story: "Dana White first said Gane would have to win the vacant belt in a fight, then the UFC reversed course and simply named him champion. He proved it at UFC 334, surviving an early storm from <b>Josh Hokit</b> and out-working him over five rounds — a record 237 significant strikes. Aspinall says he isn't retiring and hopes to return in 2027. Next in the division: <b>Alex Pereira vs Sergei Pavlovich at UFC 335 on Dec 12</b>, and Johnny Walker is suddenly a name after two straight finishes." },
   { name: "Light Heavyweight", weight: "205 lb", champ: { name: "Carlos Ulberg", record: "15-1", country: "New Zealand" },
     beltFacts: "Won the <b>vacant</b> belt in April 2026 with a first-round KO of Jiří Procházka — but <b>tore his ACL in that fight and is out until 2027</b>. <b>0 defenses.</b>",
-    top5: [{ rank: 1, name: "Magomed Ankalaev", record: "20-2-1" }, { rank: 2, name: "Jiří Procházka", record: "32-6-1" }, { rank: 3, name: "Alex Pereira", record: "13-4" }, { rank: 4, name: "Khalil Rountree Jr.", record: "15-7" }, { rank: 5, name: "Navajo Stirling", record: "11-0" }],
-    story: "The division is frozen: Ulberg (who says he's targeting an <b>early-2027 return</b>) keeps the belt on ice, and an <b>interim title</b> is in the air — Procházka vs Paulo Costa is reportedly in early negotiations, though Procházka himself has been coy, no card has been named, and nothing is official. Ankalaev still has the strongest claim on paper. New arrival to watch: middleweight escapee Reinier de Ridder <b>blitzed Roman Dolidze in one round</b> in his 205 debut on Aug 22." },
+    top5: [{ rank: 1, name: "Magomed Ankalaev", record: "20-2-1" }, { rank: 2, name: "Jiří Procházka", record: "32-7-1" }, { rank: 3, name: "Alex Pereira", record: "13-4" }, { rank: 4, name: "Khalil Rountree Jr.", record: "15-7" }, { rank: 5, name: "Navajo Stirling", record: "12-0" }],
+    story: "The division is frozen while Ulberg (who says he's targeting an <b>early-2027 return</b>) heals, and an interim title has been talked about but nothing is booked. The big news: <b>unbeaten Navajo Stirling knocked out Jiří Procházka</b> in round two in Doha on Nov 21 — expect him to jump up when the rankings update, and he's now a real title contender. Ankalaev still has the strongest claim on paper; Alex Pereira fights at heavyweight (vs Sergei Pavlovich) at UFC 335." },
   { name: "Middleweight", weight: "185 lb", champ: { name: "Sean Strickland", record: "31-7", country: "USA" },
     beltFacts: "Won it in May 2026 by <b>split decision over Khamzat Chimaev</b> — one of the year's biggest upsets, and his second reign. <b>0 defenses.</b>",
     top5: [{ rank: 1, name: "Khamzat Chimaev", record: "15-1" }, { rank: 2, name: "Dricus du Plessis", record: "24-3" }, { rank: 3, name: "Nassourdine Imavov", record: "17-4" }, { rank: 4, name: "Brendan Allen", record: "28-7" }, { rank: 5, name: "Caio Borralho", record: "18-2" }],
@@ -354,7 +361,7 @@ DIVISIONS.men = [
     story: "The feel-good story of the year — the ultimate fan-favorite brawler finally won the big one on the White House lawn. Topuria's camp wants an immediate rematch, but <b>Arman Tsarukyan settled the argument at UFC 331: a first-round knockout of Mauricio Ruffy</b> in a five-round eliminator. He is the clear No. 1 contender, and Gaethje vs Tsarukyan is the fight the UFC is expected to book next." },
   { name: "Featherweight", weight: "145 lb", champ: { name: "Alexander Volkanovski", record: "29-4", country: "Australia" },
     beltFacts: "Regained the vacant belt in April 2025, beat Diego Lopes again in Jan 2026, then <b>knocked out unbeaten Movsar Evloev at UFC 333</b> (Oct 24). <b>2 defenses</b> this reign — one more ties José Aldo's featherweight record.",
-    top5: [{ rank: 1, name: "Movsar Evloev", record: "20-1" }, { rank: 2, name: "Diego Lopes", record: "28-8" }, { rank: 3, name: "Lerone Murphy", record: "17-1-1" }, { rank: 4, name: "Aljamain Sterling", record: "26-5" }, { rank: 5, name: "Yair Rodriguez", record: "21-5" }],
+    top5: [{ rank: 1, name: "Movsar Evloev", record: "20-1" }, { rank: 2, name: "Diego Lopes", record: "28-8" }, { rank: 3, name: "Lerone Murphy", record: "17-1-1" }, { rank: 4, name: "Aljamain Sterling", record: "26-6" }, { rank: 5, name: "Yair Rodriguez", record: "21-5" }],
     story: "<b>Volkanovski, 38, stopped Evloev in round two</b> — the 20-0 wrestler's first loss — and keeps proving the age questions wrong. Who's next is wide open: he has floated a farewell superfight with lightweight champ Justin Gaethje, while Diego Lopes and Lerone Murphy wait at featherweight." },
   { name: "Bantamweight", weight: "135 lb", champ: { name: "Petr Yan", record: "21-5", country: "Russia" },
     beltFacts: "Regained the belt in Dec 2025 with a decision over Merab Dvalishvili, then <b>beat him again at UFC 333</b> (Oct 24, 48-47 on all three cards) to win their trilogy 2-1. <b>1 defense</b> this reign.",
@@ -370,9 +377,9 @@ P4P.men = [{ name: "Islam Makhachev", record: "29-1" }, { name: "Alexander Volka
 
 /* ============ STORYLINES & UFC 101 ============ */
 STORYLINES.push(
-  { em: "🥃", title: "Johnny Walker, heavyweight", body: [
-    "Moving up has made <b>Johnny Walker</b> look like a new fighter. Five weeks after knocking out Mick Parkin with a knee in his heavyweight debut, he took a short-notice main event against ranked Waldo Cortes-Acosta, was losing on two of three cards, and <b>stopped him in round three</b>. Two fights, two finishes — and suddenly the 6-foot-6 Brazilian is a name at heavyweight.",
-    "Next up in the division: <b>Alex Pereira vs Sergei Pavlovich at UFC 335</b> on Dec 12 — the winner could be next in line for Ciryl Gane."] },
+  { em: "🔥", title: "Navajo Stirling is for real", body: [
+    "Unbeaten light heavyweight <b>Navajo Stirling knocked out former champion Jiří Procházka</b> with a right hand in the last seconds of round two in Doha. He's 12-0 now, and with champion Carlos Ulberg out with a knee injury until 2027, Stirling just put himself in the title conversation.",
+    "Same night: Argentina's <b>Kevin Vallejos beat ex-champ Aljamain Sterling</b> to stay unbeaten in the UFC, and <b>Brian Ortega retired</b> after losing a decision to Dan Hooker."] },
   { em: "🐐", title: "Makhachev owns the record books", body: [
     "At UFC 330 Islam Makhachev out-pointed Ian Machado Garry for his first welterweight defense and his <b>17th straight UFC win — breaking Anderson Silva's all-time record</b> (16) that stood for 14 years. He named <b>Carlos Prates</b> as the most deserving next challenger, waved off unbeaten Michael Morales, and hinted he misses lightweight — where a Topuria superfight still lurks."] },
   { em: "🏆", title: "UFC 334: both champs hold on — and Wonderboy says goodbye", body: [
