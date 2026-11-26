@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "November 22, 2026";
+const ANALYSIS_STAMP = "November 26, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -89,54 +89,12 @@ Object.assign(FIGHTERS, {
       "Went 4-0 in his first year in the UFC, including a knockout of Derrick Lewis"],
     weaknesses: ["Gives up three inches of height and eight of reach", "Couldn't keep up with Gane's volume over five rounds"],
     history: "From Fresno, California: a state-champion high school wrestler who became an All-American at Fresno State. He has run through the UFC since arriving, 4-0 in under a year, including a stoppage of Derrick Lewis at the White House event. He got his title shot at UFC 334 and lost a close decision to Ciryl Gane (48-47 on all three cards) — the first loss of his career." },
-  kaylaharrison: { name: "Kayla Harrison", ht: 68, reach: 66, nick: "", age: 36, country: "USA", style: "Olympic judo champion — throws, top control and crushing submissions", strengths: [
-      "Two-time Olympic gold medalist in judo",
-      "19-1, and nobody has been able to stop her takedowns and throws",
-      "Submitted Julianna Peña with a kimura to win the belt in June 2025"],
-    weaknesses: ["Coming back from neck surgery — her first fight in 17 months", "Less dangerous if the fight stays standing at range"],
-    history: "An American judo legend who became a dominant MMA fighter, first in the PFL and then the UFC. She won the bantamweight belt in June 2025. Her first defense, against Nunes in January, was postponed when she needed surgery for herniated discs in her neck. Now it's finally happening." },
-  amandanunes: { name: "Amanda Nunes", ht: 68, reach: 69, nick: "The Lioness", age: 38, country: "Brazil", style: "Power striker with black-belt jiu-jitsu — the most complete woman ever to fight", strengths: [
-      "Widely seen as the greatest women's fighter of all time — beat Cyborg, Rousey and Shevchenko twice",
-      "13 knockout wins: real one-punch power",
-      "Former two-division champion who has been in every kind of big fight"],
-    weaknesses: ["Hasn't fought since June 2023 — three years of ring rust", "Turning 39 next spring, against a younger, bigger grappler"],
-    history: "From Bahia, Brazil. She held two UFC belts at once and beat nearly every big name in women's MMA before retiring in 2023 with a win over Irene Aldana. She has said retirement didn't suit her, and she came back for one reason: to take Harrison's belt." },
   caioborralho: { name: "Caio Borralho", reach: 75, nick: "The Natural", age: 33, country: "Brazil", style: "Patient, well-rounded counter-fighter — smart striking, strong grappling", strengths: [
       "Ranked in the middleweight top five, with only two losses in 21 fights",
       "Beat Reinier de Ridder by decision in March",
       "Rarely makes mistakes — hard to beat cleanly"],
     weaknesses: ["Gives up four inches of reach to a much bigger man", "Methodical style can let a striker set the pace"],
     history: "A Brazilian middleweight with an 18-2 record (plus one no contest) who climbed into the title picture by beating good fighters steadily rather than flashily. His March win over Reinier de Ridder kept him near the top. A win at the Garden keeps him in line for a title shot." },
-  yousribelgaroui: { name: "Yousri Belgaroui", ht: 78, reach: 79, nick: "", age: 34, country: "Tunisia", style: "Towering kickboxer — long kicks, knees and straight punches", strengths: [
-      "Elite kickboxing pedigree: three-time Glory middleweight title challenger",
-      "Enormous for middleweight: 6-foot-6 with a 79-inch reach",
-      "Dangerous at range, where most middleweights can't touch him"],
-    weaknesses: ["Newer to MMA wrestling and grappling", "Faces the best all-rounder of his career"],
-    history: "A Tunisian kickboxer who fought for the Glory middleweight title three times before switching to MMA and joining the UFC. His size and kickboxing make him a nightmare at range. Borralho is the toughest test he's faced, and a big step up in the rankings." },
-  kevinholland: { name: "Kevin Holland", ht: 75, reach: 81, nick: "Trailblazer", age: 33, country: "USA", style: "Creative, unorthodox striker with a long reach and a big personality", strengths: [
-      "Huge 81-inch reach and a real knack for finishing",
-      "Experience: 44 pro fights against all kinds of opponents",
-      "Beat Randy Brown by unanimous decision in April"],
-    weaknesses: ["Has been up and down in recent years", "Can be out-wrestled and out-worked by grinders"],
-    history: "One of the UFC's most entertaining fighters, with a 29-15 record split between welterweight and middleweight. He's famous for his trash talk and wild finishes. He beat Randy Brown in April and now faces a ranked, dangerous striker." },
-  urosmedic: { name: "Uros Medic", ht: 73, reach: 71, nick: "The Doctor", age: 33, country: "USA", style: "Southpaw power striker who looks for the knockout", strengths: [
-      "Heavy left hand and plenty of knockout wins",
-      "Ranked in the welterweight top 15",
-      "Beat veteran Muslim Salikhov last November"],
-    weaknesses: ["Gives up ten inches of reach to Holland", "Facing a far more experienced opponent"],
-    history: "A ranked welterweight with a reputation as a knockout artist and a dangerous southpaw left. Beating a big name like Holland at the Garden would be his best win yet." },
-  bilalhasan: { name: "Bilal Hasan", ht: 67, reach: 70, nick: "The IndoNinja", age: 25, country: "Indonesia", style: "Explosive young finisher — knockouts from anywhere", strengths: [
-      "Unbeaten: 10-0, with eight knockouts",
-      "Won his contract with a 45-second TKO on the Contender Series in August",
-      "Long 70-inch reach for a flyweight"],
-    weaknesses: ["UFC debut — and at Madison Square Garden", "Hasn't been tested by anyone this experienced"],
-    history: "A 25-year-old flyweight with Indonesian roots who has finished nearly everyone he's fought. He earned his UFC contract on the Contender Series in August with a 45-second TKO. The UFC put him straight onto a stacked Garden main card." },
-  luisgurule: { name: "Luis Gurule", ht: 65, reach: 64, nick: "Grim", age: 32, country: "USA", style: "Busy, tough flyweight who wins scrappy fights", strengths: [
-      "Experience: about 15 pro fights and several UFC appearances",
-      "Beat Daniel Barez by decision in May",
-      "Tough and durable"],
-    weaknesses: ["Lost to Rei Tsuruya by first-round submission in May", "Gives up six inches of reach to Hasan"],
-    history: "A US flyweight with a record around 11-4 who has been in and out of the UFC win column. He beat Daniel Barez in May, then got submitted by Rei Tsuruya two weeks later. Here he's the veteran test for a hyped debutant." },
   jiriprochazka: { name: "Jiří Procházka", reach: 80, nick: "Denisa", age: 34, country: "Czech Republic", style: "Wild, unorthodox striker — hands low, constant forward pressure", strengths: [
       "Finisher: 28 knockouts in 32 wins",
       "Former light heavyweight champion",
@@ -271,16 +229,6 @@ Object.assign(FIGHTERS, {
 
 /* ============ MATCHUP NOTES — main-card fights on current cards ============ */
 Object.assign(MATCHUPS, {
-  "cirylgane|joshhokit": { title: "Heavyweight title", odds: "Gane -210, Hokit +170 — money has come in on Hokit this week",
-    note: "Striker vs wrestler, five rounds. Gane will try to stay at range with his reach and footwork and pick Hokit apart. Hokit needs to close the distance, get his hands on Gane and drag him down — he's never been beaten and finishes almost everyone he fights. If Gane's takedown defense holds, the champ should win comfortably; if Hokit gets him down early, this gets very interesting." },
-  "amandanunes|kaylaharrison": { title: "Women's bantamweight title", odds: "Harrison -192, Nunes +160",
-    note: "The biggest women's fight in years. Harrison is younger and bigger, with Olympic judo that has made her almost impossible to fight on the inside. Nunes is the greatest ever and the better striker, but she hasn't fought in three years. Nunes needs to keep it standing and land early; once Harrison gets a grip, it's her fight." },
-  "caioborralho|yousribelgaroui": { odds: "Borralho -155, Belgaroui +130 — Borralho has been bet up from -120",
-    note: "The all-rounder against the giant kickboxer. Belgaroui is 6-foot-6 with a 79-inch reach and three Glory title fights behind him; at range he's very dangerous. Borralho wants to close the distance, wrestle and make him work on the mat. If Borralho gets him down, it's his fight; if it stays at kicking range, the upset is on." },
-  "kevinholland|urosmedic": { odds: "Medic -165, Holland +140",
-    note: "A fun striking matchup at welterweight. Holland has a ten-inch reach advantage and a creative, unpredictable style. Medic is a ranked southpaw puncher with a heavy left hand. Holland needs to keep him on the end of his long shots; Medic needs to walk him down. Somebody is probably getting knocked down." },
-  "bilalhasan|luisgurule": { odds: "Hasan -950, Gurule +650 — the biggest favorite on the card",
-    note: "A big debut. Hasan is 10-0 with eight knockouts and won his contract in 45 seconds. Gurule is the experienced, scrappy veteran, coming off a quick submission loss. Fans and models both lean heavily toward the newcomer, but UFC debuts at the Garden are a different kind of pressure." },
   "jiriprochazka|navajostirling": { odds: "Stirling -150, Procházka +125 — it opened as a pick 'em and the money has gone to Stirling",
     note: "Chaos against control, over five rounds. Procházka fights with his hands low and throws from everywhere; he's either knocking you out or getting hit trying. Stirling is unbeaten, younger and more disciplined, and just flattened Jan Blachowicz. If Stirling stays composed and counters, the prospect takes the veteran's spot; if Procházka drags him into a brawl, anything can happen." },
   "aljamainsterling|kevinvallejos": { odds: "Vallejos -125, Sterling +105 — close to a coin flip",
@@ -297,12 +245,18 @@ Object.assign(MATCHUPS, {
     note: "Alex Pereira, former champion at middleweight and light heavyweight, tries the big boys against one of heavyweight's hardest punchers. Pavlovich is bigger and fires heavy overhands; Pereira's left hook has flattened champions. Whoever lands clean first probably wins." },
   "brandonmoreno|charlesjohnson": { odds: "Lines not posted at write-up time",
     note: "Former flyweight champion Brandon Moreno, back in the win column after a split decision in September, against Charles Johnson, a busy switch-stance striker. Moreno's experience and boxing are the edge, but he's lost two of his last three." },
-  "israeladesanya|sharamagomedov": { odds: "Adesanya -150, Magomedov +130 — Adesanya opened -205, but money has poured in on Magomedov",
+  "israeladesanya|sharamagomedov": { odds: "Adesanya -160, Magomedov +135 — Adesanya opened -205, but money has poured in on Magomedov",
     note: "A legend fighting for his career against a young knockout puncher. Adesanya is the taller man with a seven-inch reach edge and still has some of the best striking skills the division has seen — but he's lost four straight, the last by knockout. Magomedov has 12 knockouts in 17 wins and comes forward hunting the finish. If Adesanya can keep him at the end of his jab, the old master wins; if Magomedov drags him into a firefight, it could be a sad night." },
-  "ianmachadogarry|yaroslavamosov": { odds: "Garry -145, Amosov +125 — Garry opened -185",
+  "ianmachadogarry|yaroslavamosov": { odds: "Garry -190, Amosov +160",
     note: "Slick striker vs suffocating wrestler. Garry is long, quick and likes to pick opponents apart from the outside. Amosov, the former Bellator champion, has lost once in 31 fights and wants to take Garry down and grind. If Garry keeps it standing, he's the favorite for a reason; if Amosov gets his hands on him early, this could get ugly for the Irishman." },
   "ethynewing|kylerphillips": { odds: "Lines not posted at write-up time",
     note: "A rising knockout artist against a skilled veteran who needs a win. Ewing has won 10 in a row, eight of his wins by knockout, and took his UFC debut on two days' notice. Phillips is a slick, creative striker who once beat Song Yadong, but he's lost three straight. Ewing's power vs Phillips's experience and three-inch reach edge." },
+  "stevegarcia|yairrodriguez": { odds: "Lines not posted at write-up time",
+    note: "Two ranked-level featherweights, both 34, who both like to fight. Rodriguez is a creative, kick-heavy striker and a former interim champion. Garcia is a tall, high-pressure southpaw who won seven straight before Diego Lopes stopped him in June. The winner jumps back into the featherweight conversation." },
+  "joshuavan|manelkape": { title: "Flyweight title", odds: "Van -125, Kape +105 — close to a pick 'em",
+    note: "The young champion against the division's most dangerous striker. Van is relentless, throws huge volume and has won his big fights on pressure and cardio. Kape is explosive, with sudden knockout power, and has been calling for this shot for years. If Van drags it into deep water, he keeps the belt; if Kape lands clean early, there's a new champ." },
+  "carlosprates|michaelmorales": { title: "Interim welterweight title", odds: "Prates -175, Morales +145",
+    note: "Two knockout artists for the right to face Islam Makhachev. Prates is a tall, unorthodox Muay Thai striker who finishes people. Morales is unbeaten at 19-0, patient and powerful. Prates was the man Makhachev himself named as the most deserving challenger; Morales has a perfect record to protect." },
 });
 
 /* ============ EVENT META — which fights are the main card ============ */
@@ -310,15 +264,18 @@ EVENT_META.push(
   { match: ["adesanya vs. magomedov", "adesanya vs magomedov"], titles: "",
     note: "Dec 5 in Riyadh, Saudi Arabia — a daytime card for US fans on Paramount+. Former two-time middleweight champion Israel Adesanya, on a four-fight losing streak, faces hard-hitting Shara Magomedov (17-1). In the co-main, Ian Machado Garry — back after his title loss to Islam Makhachev — meets former Bellator welterweight champion Yaroslav Amosov. Serghei Spivac vs Mario Pinto is also on the main card.",
     mainCard: ["israeladesanya|sharamagomedov", "ianmachadogarry|yaroslavamosov"] },
-  { match: ["ufc 334", "gane vs. hokit", "gane vs hokit"], titles: "2 title fights",
-    note: "<b>Ciryl Gane kept the heavyweight belt, edging Josh Hokit 48-47 on all three cards</b> — he survived an early onslaught and landed 237 significant strikes, a UFC heavyweight record. <b>Kayla Harrison submitted Amanda Nunes</b> with a rear-naked choke in round four to keep the women's bantamweight title. Caio Borralho out-pointed Yousri Belgaroui, Kevin Holland and Uros Medic fought to a majority draw, and in the night's big upset Luis Gurule (a +650 underdog) beat Bilal Hasan by split decision. On the prelims, <b>Stephen \"Wonderboy\" Thompson retired in style</b>, knocking out Charles Radtke with a spinning kick in round three.",
-    mainCard: ["cirylgane|joshhokit", "amandanunes|kaylaharrison", "caioborralho|yousribelgaroui", "kevinholland|urosmedic", "bilalhasan|luisgurule"] },
   { match: ["prochazka vs. stirling", "prochazka vs stirling", "procházka vs. stirling"], titles: "",
     note: "<b>Navajo Stirling knocked out Jiří Procházka with a right hand at 4:58 of round two</b> — still unbeaten at 12-0, and now the biggest name on his record. <b>Kevin Vallejos out-pointed former champion Aljamain Sterling</b> (30-27, 30-27, 29-28) in the co-main. Kyoji Horiguchi held off Asu Almabayev's grappling to win a decision, Ikram Aliskerov swept the cards against Jared Cannonier, and <b>Dan Hooker snapped his skid against Brian Ortega — who announced his retirement afterward</b>.",
     mainCard: ["jiriprochazka|navajostirling", "aljamainsterling|kevinvallejos", "asualmabayev|kyojihoriguchi", "brianortega|danhooker", "ikramaliskerov|jaredcannonier"] },
   { match: ["ufc 335", "oliveira vs. lopes", "oliveira vs lopes"], titles: "",
     note: "Dec 12 at T-Mobile Arena, Las Vegas — free on Paramount+, no pay-per-view. Charles Oliveira defends the BMF belt (a just-for-fun title for the sport's most exciting fighters) against Diego Lopes, and former two-division champ Alex Pereira takes on heavyweight slugger Sergei Pavlovich. Also on the main card: Brandon Moreno vs Charles Johnson and bantamweights Kyler Phillips vs Ethyn Ewing. (Joe Pyfer vs Bo Nickal was moved off this card to a February event in Cleveland.)",
-    mainCard: ["charlesoliveira|diegolopes", "alexpereira|sergeipavlovich", "brandonmoreno|charlesjohnson", "ethynewing|kylerphillips"] }
+    mainCard: ["charlesoliveira|diegolopes", "alexpereira|sergeipavlovich", "brandonmoreno|charlesjohnson", "ethynewing|kylerphillips"] },
+  { match: ["rodriguez vs. garcia", "rodriguez vs garcia", "ufc dallas"], titles: "",
+    note: "Jan 16 at American Airlines Center in Dallas — the first UFC card of 2027, on Paramount+. Former interim featherweight champion Yair Rodriguez returns against Steve Garcia, whose seven-fight winning streak was snapped by Diego Lopes in June. Roberto Soldic vs Daniel Rodriguez is the co-main. Full breakdowns closer to the date.",
+    mainCard: ["stevegarcia|yairrodriguez"] },
+  { match: ["ufc 336", "van vs. kape", "van vs kape"], titles: "2 title fights",
+    note: "Jan 30 at Scotiabank Arena in Toronto. Flyweight champion Joshua Van defends against Manel Kape, and Carlos Prates meets unbeaten Michael Morales for an <b>interim welterweight belt</b> — created because champion Islam Makhachev isn't available until after Ramadan. The winner gets Makhachev next. Full breakdowns closer to the date.",
+    mainCard: ["joshuavan|manelkape", "carlosprates|michaelmorales"] }
 );
 
 /* ============ FALLBACK SNAPSHOT (if live feed unreachable) ============ */
@@ -334,6 +291,13 @@ EVENT_META.push(
       F("Heavyweight", "Alex Pereira", "", "Sergei Pavlovich", ""),
       F("Flyweight", "Brandon Moreno", "", "Charles Johnson", ""),
       F("Bantamweight", "Kyler Phillips", "", "Ethyn Ewing", "")
+    ]},
+    { name: "UFC Fight Night: Rodriguez vs. Garcia", date: "2027-01-17T01:00Z", venue: "American Airlines Center, Dallas", fights: [
+      F("Featherweight", "Yair Rodriguez", "", "Steve Garcia", "19-6-0")
+    ]},
+    { name: "UFC 336: Van vs. Kape", date: "2027-01-31T02:00Z", venue: "Scotiabank Arena, Toronto", fights: [
+      F("Flyweight", "Joshua Van", "18-2-0", "Manel Kape", "23-7-0"),
+      F("Welterweight", "Carlos Prates", "", "Michael Morales", "19-0-0")
     ]}
   );
 })();
@@ -345,8 +309,8 @@ DIVISIONS.men = [
     story: "Dana White first said Gane would have to win the vacant belt in a fight, then the UFC reversed course and simply named him champion. He proved it at UFC 334, surviving an early storm from <b>Josh Hokit</b> and out-working him over five rounds — a record 237 significant strikes. Aspinall says he isn't retiring and hopes to return in 2027. Next in the division: <b>Alex Pereira vs Sergei Pavlovich at UFC 335 on Dec 12</b>, and Johnny Walker is suddenly a name after two straight finishes." },
   { name: "Light Heavyweight", weight: "205 lb", champ: { name: "Carlos Ulberg", record: "15-1", country: "New Zealand" },
     beltFacts: "Won the <b>vacant</b> belt in April 2026 with a first-round KO of Jiří Procházka — but <b>tore his ACL in that fight and is out until 2027</b>. <b>0 defenses.</b>",
-    top5: [{ rank: 1, name: "Magomed Ankalaev", record: "20-2-1" }, { rank: 2, name: "Jiří Procházka", record: "32-7-1" }, { rank: 3, name: "Alex Pereira", record: "13-4" }, { rank: 4, name: "Khalil Rountree Jr.", record: "15-7" }, { rank: 5, name: "Navajo Stirling", record: "12-0" }],
-    story: "The division is frozen while Ulberg (who says he's targeting an <b>early-2027 return</b>) heals, and an interim title has been talked about but nothing is booked. The big news: <b>unbeaten Navajo Stirling knocked out Jiří Procházka</b> in round two in Doha on Nov 21 — expect him to jump up when the rankings update, and he's now a real title contender. Ankalaev still has the strongest claim on paper; Alex Pereira fights at heavyweight (vs Sergei Pavlovich) at UFC 335." },
+    top5: [{ rank: 1, name: "Magomed Ankalaev", record: "20-2-1" }, { rank: 2, name: "Navajo Stirling", record: "12-0" }, { rank: 3, name: "Jiří Procházka", record: "32-7-1" }, { rank: 4, name: "Alex Pereira", record: "13-4" }, { rank: 5, name: "Khalil Rountree Jr.", record: "15-7" }],
+    story: "The division is frozen while Ulberg (who says he's targeting an <b>early-2027 return</b>) heals, and an interim title has been talked about but nothing is booked. The big news: <b>unbeaten Navajo Stirling knocked out Jiří Procházka</b> in round two in Doha on Nov 21 — he jumped to <b>#2</b> in this week's rankings and is now a real title contender. Ankalaev still has the strongest claim on paper; Alex Pereira fights at heavyweight (vs Sergei Pavlovich) at UFC 335." },
   { name: "Middleweight", weight: "185 lb", champ: { name: "Sean Strickland", record: "31-7", country: "USA" },
     beltFacts: "Won it in May 2026 by <b>split decision over Khamzat Chimaev</b> — one of the year's biggest upsets, and his second reign. <b>0 defenses.</b>",
     top5: [{ rank: 1, name: "Khamzat Chimaev", record: "15-1" }, { rank: 2, name: "Dricus du Plessis", record: "24-3" }, { rank: 3, name: "Nassourdine Imavov", record: "17-4" }, { rank: 4, name: "Brendan Allen", record: "28-7" }, { rank: 5, name: "Caio Borralho", record: "18-2" }],
@@ -361,8 +325,8 @@ DIVISIONS.men = [
     story: "The feel-good story of the year — the ultimate fan-favorite brawler finally won the big one on the White House lawn. Topuria's camp wants an immediate rematch, but <b>Arman Tsarukyan settled the argument at UFC 331: a first-round knockout of Mauricio Ruffy</b> in a five-round eliminator. He is the clear No. 1 contender, and Gaethje vs Tsarukyan is the fight the UFC is expected to book next." },
   { name: "Featherweight", weight: "145 lb", champ: { name: "Alexander Volkanovski", record: "29-4", country: "Australia" },
     beltFacts: "Regained the vacant belt in April 2025, beat Diego Lopes again in Jan 2026, then <b>knocked out unbeaten Movsar Evloev at UFC 333</b> (Oct 24). <b>2 defenses</b> this reign — one more ties José Aldo's featherweight record.",
-    top5: [{ rank: 1, name: "Movsar Evloev", record: "20-1" }, { rank: 2, name: "Diego Lopes", record: "28-8" }, { rank: 3, name: "Lerone Murphy", record: "17-1-1" }, { rank: 4, name: "Aljamain Sterling", record: "26-6" }, { rank: 5, name: "Yair Rodriguez", record: "21-5" }],
-    story: "<b>Volkanovski, 38, stopped Evloev in round two</b> — the 20-0 wrestler's first loss — and keeps proving the age questions wrong. Who's next is wide open: he has floated a farewell superfight with lightweight champ Justin Gaethje, while Diego Lopes and Lerone Murphy wait at featherweight." },
+    top5: [{ rank: 1, name: "Movsar Evloev", record: "20-1" }, { rank: 2, name: "Diego Lopes", record: "28-8" }, { rank: 3, name: "Kevin Vallejos", record: "19-1" }, { rank: 4, name: "Lerone Murphy", record: "17-1-1" }, { rank: 5, name: "Jean Silva", record: "18-3" }],
+    story: "<b>Volkanovski, 38, stopped Evloev in round two</b> — the 20-0 wrestler's first loss — and keeps proving the age questions wrong. Who's next is wide open: he has floated a farewell superfight with lightweight champ Justin Gaethje, while Diego Lopes and Lerone Murphy wait at featherweight. New name to know: <b>Kevin Vallejos jumped to #3</b> after beating Aljamain Sterling in Doha, and Yair Rodriguez (now outside the top five) faces Steve Garcia in Dallas on Jan 16." },
   { name: "Bantamweight", weight: "135 lb", champ: { name: "Petr Yan", record: "21-5", country: "Russia" },
     beltFacts: "Regained the belt in Dec 2025 with a decision over Merab Dvalishvili, then <b>beat him again at UFC 333</b> (Oct 24, 48-47 on all three cards) to win their trilogy 2-1. <b>1 defense</b> this reign.",
     top5: [{ rank: 1, name: "Merab Dvalishvili", record: "21-6" }, { rank: 2, name: "Sean O'Malley", record: "20-3" }, { rank: 3, name: "Song Yadong", record: "24-9-1" }, { rank: 4, name: "Umar Nurmagomedov", record: "20-2" }, { rank: 5, name: "Mario Bautista", record: "18-3" }],
@@ -466,7 +430,7 @@ EXPLAINERS.push(
     "Brandon Moreno": "3027545", "Charles Johnson": "4375156", "Joe Pyfer": "4684135", "Bo Nickal": "5061870",
     // Nov 12: Saudi card, from espn.com/mma/fighter/_/id profile URLs
     "Israel Adesanya": "4285679", "Shara Magomedov": "4421784", "Yaroslav Amosov": "4275020",
-    "Kyler Phillips": "4237015", "Ethyn Ewing": "4917037"
+    "Kyler Phillips": "4237015", "Ethyn Ewing": "4917037", "Steve Garcia": "3023804"
   };
   Object.keys(RAW).forEach(n => { ESPN_IDS[norm(n)] = RAW[n]; });
 })();
