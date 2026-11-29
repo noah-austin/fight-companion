@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "November 26, 2026";
+const ANALYSIS_STAMP = "November 29, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -245,7 +245,7 @@ Object.assign(MATCHUPS, {
     note: "Alex Pereira, former champion at middleweight and light heavyweight, tries the big boys against one of heavyweight's hardest punchers. Pavlovich is bigger and fires heavy overhands; Pereira's left hook has flattened champions. Whoever lands clean first probably wins." },
   "brandonmoreno|charlesjohnson": { odds: "Lines not posted at write-up time",
     note: "Former flyweight champion Brandon Moreno, back in the win column after a split decision in September, against Charles Johnson, a busy switch-stance striker. Moreno's experience and boxing are the edge, but he's lost two of his last three." },
-  "israeladesanya|sharamagomedov": { odds: "Adesanya -160, Magomedov +135 — Adesanya opened -205, but money has poured in on Magomedov",
+  "israeladesanya|sharamagomedov": { odds: "Adesanya -166, Magomedov +140 — Adesanya opened -205, but money has come in on Magomedov",
     note: "A legend fighting for his career against a young knockout puncher. Adesanya is the taller man with a seven-inch reach edge and still has some of the best striking skills the division has seen — but he's lost four straight, the last by knockout. Magomedov has 12 knockouts in 17 wins and comes forward hunting the finish. If Adesanya can keep him at the end of his jab, the old master wins; if Magomedov drags him into a firefight, it could be a sad night." },
   "ianmachadogarry|yaroslavamosov": { odds: "Garry -190, Amosov +160",
     note: "Slick striker vs suffocating wrestler. Garry is long, quick and likes to pick opponents apart from the outside. Amosov, the former Bellator champion, has lost once in 31 fights and wants to take Garry down and grind. If Garry keeps it standing, he's the favorite for a reason; if Amosov gets his hands on him early, this could get ugly for the Irishman." },
