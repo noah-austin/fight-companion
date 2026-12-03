@@ -229,7 +229,7 @@ EVENT_META.push(
 (function () {
   const F = (weight, n1, r1, n2, r2) => ({ weight, f1: { name: n1, record: r1, winner: false }, f2: { name: n2, record: r2, winner: false }, done: false, live: false });
   FALLBACK_EVENTS.push(
-    { name: "UFC Fight Night: Adesanya vs. Magomedov", date: "2026-12-05T18:00Z", venue: "Riyadh, Saudi Arabia", fights: [
+    { name: "UFC Fight Night: Adesanya vs. Kopylov", date: "2026-12-05T18:00Z", venue: "Riyadh, Saudi Arabia", fights: [
       F("Middleweight", "Israel Adesanya", "24-6-0", "Roman Kopylov", "16-5-0"),
       F("Welterweight", "Ian Machado Garry", "", "Yaroslav Amosov", "30-1-0")
     ]},
