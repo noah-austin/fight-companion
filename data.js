@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "November 29, 2026";
+const ANALYSIS_STAMP = "December 3, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -107,52 +107,12 @@ Object.assign(FIGHTERS, {
       "Young and still getting better"],
     weaknesses: ["First five-round main event", "Has never faced anyone as chaotic as Prochazka"],
     history: "An unbeaten light heavyweight who announced himself by stopping former champion Jan Blachowicz in the first round in Belgrade in August. He's already in the division's top five. On Nov 21 in Doha he knocked Procházka out at 4:58 of round two, moving to 12-0." },
-  aljamainsterling: { name: "Aljamain Sterling", ht: 67, reach: 71, nick: "", country: "USA", style: "Grappler — relentless wrestling and back-takes", strengths: [
-      "Former UFC bantamweight champion",
-      "Elite at taking the back and keeping it",
-      "Beat Brian Ortega by decision in August 2025"],
-    weaknesses: ["Can get tagged on the feet by sharp strikers", "Facing a younger, harder-hitting opponent"],
-    history: "A former UFC bantamweight champion who moved up to featherweight and is now ranked in the top five there. His game is simple and hard to stop: take you down, take your back, grind you out. He beat Brian Ortega last year and now meets one of the division's hottest young strikers." },
   kevinvallejos: { name: "Kevin Vallejos", ht: 67, reach: 68, nick: "El Chino", country: "Argentina", style: "Aggressive young striker — high volume and real power", strengths: [
       "18-1 and unbeaten in the UFC",
       "Knocked out Josh Emmett in round one in March, and Giga Chikadze before that",
       "Throws a lot — over six significant strikes a minute"],
     weaknesses: ["Has never faced a grappler like Sterling", "Gives up three inches of reach"],
     history: "An Argentine featherweight in his mid-20s who has won every fight since joining the UFC. He knocked out Giga Chikadze in December 2025 and stopped veteran Josh Emmett in the first round in March. Sterling is the big step up." },
-  kyojihoriguchi: { name: "Kyoji Horiguchi", ht: 64, nick: "", country: "Japan", style: "Lightning-fast karate-style striker — blitzes in and out", strengths: [
-      "Former Rizin and Bellator champion",
-      "Speed and footwork few flyweights can match",
-      "Beat Amir Albazi in his UFC return"],
-    weaknesses: ["Stopped by Manel Kape in round three in June", "Rarely goes for submissions"],
-    history: "A Japanese veteran who trains at American Top Team. He fought Demetrious Johnson for the UFC title back in 2015, then won belts in Rizin and Bellator. He returned to the UFC this year, beat Amir Albazi, then lost to Manel Kape in June." },
-  asualmabayev: { name: "Asu Almabayev", ht: 64, reach: 65, nick: "Zulfikar", age: 32, country: "Kazakhstan", style: "Grappler — wrestling and submissions", strengths: [
-      "Submitted his last two opponents, Alex Perez and Charles Johnson",
-      "Keeps grinding with takedowns",
-      "24-3 record"],
-    weaknesses: ["Stopped by Manel Kape in a 2025 main event", "Less active on the feet than Horiguchi"],
-    history: "A Kazakh flyweight who bounced back from a stoppage loss to Manel Kape in March 2025 by submitting Alex Perez and then Charles Johnson in June. Beating a former two-promotion champion would put him right back in the title picture." },
-  danhooker: { name: "Dan Hooker", ht: 72, reach: 75, nick: "The Hangman", age: 36, country: "New Zealand", style: "Tall, rangy striker with knees and elbows", strengths: [
-      "Big reach edge: 75 inches to Ortega's 69",
-      "Huge experience against the best lightweights",
-      "Never in a boring fight"],
-    weaknesses: ["Three straight stoppage losses", "Fighting again only weeks after being knocked out in September"],
-    history: "A New Zealander from City Kickboxing and one of the most fan-friendly lightweights of the past decade. The last year has been rough: losses to Arman Tsarukyan, Benoît Saint Denis and, in September, Salahdine Parnasse. He asked for a quick turnaround to fight Ortega." },
-  brianortega: { name: "Brian Ortega", ht: 68, reach: 69, nick: "", country: "USA", style: "Jiu-jitsu ace who can win from bad positions", strengths: [
-      "Dangerous submissions from anywhere",
-      "Twice fought for the featherweight title"],
-    weaknesses: ["Hasn't fought since losing to Aljamain Sterling in August 2025", "Gives up four inches of height and six of reach"],
-    history: "A jiu-jitsu specialist and two-time featherweight title challenger (Max Holloway in 2018, Alexander Volkanovski in 2021). He lost to Aljamain Sterling in August 2025, then pulled out of a fight with Renato Moicano in March. This is his long-delayed move up to lightweight." },
-  ikramaliskerov: { name: "Ikram Aliskerov", ht: 72, reach: 76, nick: "", age: 33, country: "Russia", style: "Accurate, powerful striker with a wrestling base", strengths: [
-      "Lands about 64% of his strikes",
-      "Very hard to take down",
-      "Beat Brunno Ferreira by decision in June"],
-    weaknesses: ["Lost to Robert Whittaker in his one big main-event chance (2024)"],
-    history: "A Russian middleweight who has lost only twice: to Khamzat Chimaev back in 2019 and to Robert Whittaker in 2024. He beat Brunno Ferreira in June. A win over a former title challenger would push him up the rankings." },
-  jaredcannonier: { name: "Jared Cannonier", ht: 71, reach: 77, nick: "The Killa Gorilla", country: "USA", style: "Powerful counter-striker with heavy leg kicks", strengths: [
-      "Former middleweight title challenger (vs Israel Adesanya, 2022)",
-      "Real power — 11 knockout wins"],
-    weaknesses: ["Lost four of his last five"],
-    history: "Once over 300 pounds, he lost more than 100 to chase a fight career, debuted in the UFC at heavyweight in 2015 and worked his way down to middleweight, where he fought Israel Adesanya for the title. He's lost four of his last five, most recently to Christian Leroy Duncan in July." },
   charlesoliveira: { name: "Charles Oliveira", ht: 70, reach: 74, nick: "Do Bronx", country: "Brazil", style: "Jiu-jitsu master with dangerous, improved striking", strengths: [
       "World-class submissions — he can finish from any position",
       "Former lightweight champion and current BMF titleholder",
@@ -191,16 +151,10 @@ Object.assign(FIGHTERS, {
     history: "An American flyweight who won the LFA title before joining the UFC. His 2026 has been mixed, with losses to Alex Perez in January and Asu Almabayev in June. A win over a former champion would be the biggest of his career." },
   israeladesanya: { name: "Israel Adesanya", ht: 76, reach: 80, nick: "The Last Stylebender", country: "New Zealand", style: "Elite kickboxer — long, precise and hard to hit", strengths: [
       "Two-time middleweight champion",
-      "Huge reach advantage: 80 inches to Magomedov's 73",
+      "Big reach advantage: 80 inches to Kopylov's 75",
       "Some of the best striking technique in UFC history"],
     weaknesses: ["Lost four straight, the last by knockout", "Five losses in his last six fights"],
     history: "Born in Nigeria and raised in New Zealand, he ruled the middleweight division for years and beat Alex Pereira to win back the belt in 2023. Since then he's lost to Sean Strickland, Dricus du Plessis, Nassourdine Imavov and, in March, Joe Pyfer. This fight may decide how long he keeps going." },
-  sharamagomedov: { name: "Shara Magomedov", ht: 74, reach: 73, nick: "", age: 32, country: "Russia", style: "Power striker — most of his wins are knockouts", strengths: [
-      "17-1 with 12 knockouts",
-      "Beat Michel Pereira by decision in June",
-      "Younger and fresher than Adesanya"],
-    weaknesses: ["Only loss was to Michael Page, a slick long-range striker", "Gives up seven inches of reach"],
-    history: "A Russian middleweight who has won 17 of 18 pro fights, 12 by knockout. His only defeat came against Michael Page in February 2025; since then he's beaten Marc-André Barriault and Michel Pereira. He called for this fight with Adesanya and got it." },
   ianmachadogarry: { name: "Ian Machado Garry", nick: "The Future", country: "Ireland", style: "Long, quick counter-striker", strengths: [
       "Fought for the welterweight title in August",
       "Fast, accurate striking from range",
@@ -225,28 +179,22 @@ Object.assign(FIGHTERS, {
       "Took his UFC debut on 48 hours' notice and won"],
     weaknesses: ["Only two UFC fights", "First time on a numbered-event main card"],
     history: "A young American bantamweight who won a regional title, then took a UFC debut against Malcolm Wellmaker on two days' notice at UFC 322 and won. He knocked out Rafael Estevam in round three in April. A win over a name like Phillips would push him toward the rankings." },
+  romankopylov: { name: "Roman Kopylov", ht: 72, reach: 75, nick: "", country: "Russia", style: "Southpaw power puncher", strengths: [
+      "13 knockouts in 16 wins",
+      "Knocked out Ateba Gautier in round one in October",
+      "Two straight wins"],
+    weaknesses: ["Took the fight on two days' notice", "Gives up four inches of height and five of reach"],
+    history: "A Russian middleweight with heavy hands. After losses to Paulo Costa and Gregory Rodrigues in 2025, he beat Marco Tulio in May and then flattened highly touted Ateba Gautier at UFC 332 in October. Now he gets the biggest fight of his life on two days' notice." },
 });
 
 /* ============ MATCHUP NOTES — main-card fights on current cards ============ */
 Object.assign(MATCHUPS, {
-  "jiriprochazka|navajostirling": { odds: "Stirling -150, Procházka +125 — it opened as a pick 'em and the money has gone to Stirling",
-    note: "Chaos against control, over five rounds. Procházka fights with his hands low and throws from everywhere; he's either knocking you out or getting hit trying. Stirling is unbeaten, younger and more disciplined, and just flattened Jan Blachowicz. If Stirling stays composed and counters, the prospect takes the veteran's spot; if Procházka drags him into a brawl, anything can happen." },
-  "aljamainsterling|kevinvallejos": { odds: "Vallejos -125, Sterling +105 — close to a coin flip",
-    note: "Wrestler vs knockout artist. Sterling, the former bantamweight champion, wants to take Vallejos down and wrap him up from the back. Vallejos throws a lot and hits hard, and he's said he'll knock Sterling out if Sterling tries to wrestle. If the young Argentine keeps it standing, he's dangerous; if Sterling gets his hands on him, it's a long night for Vallejos." },
-  "asualmabayev|kyojihoriguchi": { odds: "Horiguchi -195, Almabayev +165",
-    note: "Speed vs grip. Horiguchi is a blur on the feet, darting in and out with karate-style blitzes. Almabayev is the bigger submission threat and wants to wrestle. Both are coming back from losses to Manel Kape, so the winner climbs right back into the flyweight title picture." },
-  "brianortega|danhooker": { odds: "Hooker -160, Ortega +135",
-    note: "Two fan favorites who badly need a win. Hooker is the taller man with a six-inch reach edge and will want to pick Ortega apart on the feet. Ortega is one of the best jiu-jitsu fighters in the division and can win from bad spots. Hooker has been stopped three straight times; Ortega hasn't fought in over a year. Classic striker vs grappler." },
-  "ikramaliskerov|jaredcannonier": { odds: "Aliskerov -370, Cannonier +290 — the biggest favorite on the main card",
-    note: "A rising contender against a former title challenger. Aliskerov is accurate and powerful on the feet and very hard to take down. Cannonier has real knockout power and a lot of experience, but he's lost four of his last five. This is the kind of fight a contender is supposed to win; Cannonier needs it to stay relevant." },
   "charlesoliveira|diegolopes": { odds: "Oliveira -155, Lopes +130",
     note: "For the BMF belt — not a division title, but a badge for the sport's most exciting fighters. Oliveira is a former lightweight champion and one of the greatest submission artists ever. Lopes is an aggressive featherweight contender who loves to scramble and throw. Neither man plays it safe, so expect action from the opening bell." },
   "alexpereira|sergeipavlovich": { odds: "Pavlovich -205, Pereira +170 — Pereira opened a slight underdog and the gap has grown",
     note: "Alex Pereira, former champion at middleweight and light heavyweight, tries the big boys against one of heavyweight's hardest punchers. Pavlovich is bigger and fires heavy overhands; Pereira's left hook has flattened champions. Whoever lands clean first probably wins." },
   "brandonmoreno|charlesjohnson": { odds: "Lines not posted at write-up time",
     note: "Former flyweight champion Brandon Moreno, back in the win column after a split decision in September, against Charles Johnson, a busy switch-stance striker. Moreno's experience and boxing are the edge, but he's lost two of his last three." },
-  "israeladesanya|sharamagomedov": { odds: "Adesanya -166, Magomedov +140 — Adesanya opened -205, but money has come in on Magomedov",
-    note: "A legend fighting for his career against a young knockout puncher. Adesanya is the taller man with a seven-inch reach edge and still has some of the best striking skills the division has seen — but he's lost four straight, the last by knockout. Magomedov has 12 knockouts in 17 wins and comes forward hunting the finish. If Adesanya can keep him at the end of his jab, the old master wins; if Magomedov drags him into a firefight, it could be a sad night." },
   "ianmachadogarry|yaroslavamosov": { odds: "Garry -190, Amosov +160",
     note: "Slick striker vs suffocating wrestler. Garry is long, quick and likes to pick opponents apart from the outside. Amosov, the former Bellator champion, has lost once in 31 fights and wants to take Garry down and grind. If Garry keeps it standing, he's the favorite for a reason; if Amosov gets his hands on him early, this could get ugly for the Irishman." },
   "ethynewing|kylerphillips": { odds: "Lines not posted at write-up time",
@@ -257,16 +205,15 @@ Object.assign(MATCHUPS, {
     note: "The young champion against the division's most dangerous striker. Van is relentless, throws huge volume and has won his big fights on pressure and cardio. Kape is explosive, with sudden knockout power, and has been calling for this shot for years. If Van drags it into deep water, he keeps the belt; if Kape lands clean early, there's a new champ." },
   "carlosprates|michaelmorales": { title: "Interim welterweight title", odds: "Prates -175, Morales +145",
     note: "Two knockout artists for the right to face Islam Makhachev. Prates is a tall, unorthodox Muay Thai striker who finishes people. Morales is unbeaten at 19-0, patient and powerful. Prates was the man Makhachev himself named as the most deserving challenger; Morales has a perfect record to protect." },
+  "israeladesanya|romankopylov": { odds: "Adesanya -155, Kopylov +130 — posted after the late opponent change",
+    note: "A short-notice main event. Adesanya is taller with a five-inch reach edge and is one of the most skilled strikers the division has seen, but he's lost four straight. Kopylov is a southpaw with 13 knockouts in 16 wins who stopped Ateba Gautier in round one in October — and he only had days to prepare. If Adesanya keeps him on the end of his jab and kicks, the old master finally snaps the skid; if Kopylov closes the distance and lands his left, it's a fifth straight loss." },
 });
 
 /* ============ EVENT META — which fights are the main card ============ */
 EVENT_META.push(
-  { match: ["adesanya vs. magomedov", "adesanya vs magomedov"], titles: "",
-    note: "Dec 5 in Riyadh, Saudi Arabia — a daytime card for US fans on Paramount+. Former two-time middleweight champion Israel Adesanya, on a four-fight losing streak, faces hard-hitting Shara Magomedov (17-1). In the co-main, Ian Machado Garry — back after his title loss to Islam Makhachev — meets former Bellator welterweight champion Yaroslav Amosov. Serghei Spivac vs Mario Pinto is also on the main card.",
-    mainCard: ["israeladesanya|sharamagomedov", "ianmachadogarry|yaroslavamosov"] },
-  { match: ["prochazka vs. stirling", "prochazka vs stirling", "procházka vs. stirling"], titles: "",
-    note: "<b>Navajo Stirling knocked out Jiří Procházka with a right hand at 4:58 of round two</b> — still unbeaten at 12-0, and now the biggest name on his record. <b>Kevin Vallejos out-pointed former champion Aljamain Sterling</b> (30-27, 30-27, 29-28) in the co-main. Kyoji Horiguchi held off Asu Almabayev's grappling to win a decision, Ikram Aliskerov swept the cards against Jared Cannonier, and <b>Dan Hooker snapped his skid against Brian Ortega — who announced his retirement afterward</b>.",
-    mainCard: ["jiriprochazka|navajostirling", "aljamainsterling|kevinvallejos", "asualmabayev|kyojihoriguchi", "brianortega|danhooker", "ikramaliskerov|jaredcannonier"] },
+  { match: ["adesanya vs. magomedov", "adesanya vs magomedov", "adesanya vs. kopylov", "adesanya vs kopylov"], titles: "",
+    note: "Dec 5 in Riyadh, Saudi Arabia — a daytime card for US fans on Paramount+. <b>Late change:</b> Shara Magomedov pulled out sick two days before the fight, so former two-time middleweight champion Israel Adesanya, on a four-fight losing streak, now faces Russian knockout artist Roman Kopylov on short notice. In the co-main, Ian Machado Garry — back after his title loss to Islam Makhachev — meets former Bellator welterweight champion Yaroslav Amosov.",
+    mainCard: ["israeladesanya|romankopylov", "ianmachadogarry|yaroslavamosov"] },
   { match: ["ufc 335", "oliveira vs. lopes", "oliveira vs lopes"], titles: "",
     note: "Dec 12 at T-Mobile Arena, Las Vegas — free on Paramount+, no pay-per-view. Charles Oliveira defends the BMF belt (a just-for-fun title for the sport's most exciting fighters) against Diego Lopes, and former two-division champ Alex Pereira takes on heavyweight slugger Sergei Pavlovich. Also on the main card: Brandon Moreno vs Charles Johnson and bantamweights Kyler Phillips vs Ethyn Ewing. (Joe Pyfer vs Bo Nickal was moved off this card to a February event in Cleveland.)",
     mainCard: ["charlesoliveira|diegolopes", "alexpereira|sergeipavlovich", "brandonmoreno|charlesjohnson", "ethynewing|kylerphillips"] },
@@ -283,7 +230,7 @@ EVENT_META.push(
   const F = (weight, n1, r1, n2, r2) => ({ weight, f1: { name: n1, record: r1, winner: false }, f2: { name: n2, record: r2, winner: false }, done: false, live: false });
   FALLBACK_EVENTS.push(
     { name: "UFC Fight Night: Adesanya vs. Magomedov", date: "2026-12-05T18:00Z", venue: "Riyadh, Saudi Arabia", fights: [
-      F("Middleweight", "Israel Adesanya", "24-6-0", "Shara Magomedov", "17-1-0"),
+      F("Middleweight", "Israel Adesanya", "24-6-0", "Roman Kopylov", "16-5-0"),
       F("Welterweight", "Ian Machado Garry", "", "Yaroslav Amosov", "30-1-0")
     ]},
     { name: "UFC 335: Oliveira vs. Lopes", date: "2026-12-13T02:00Z", venue: "T-Mobile Arena, Las Vegas", fights: [
@@ -430,7 +377,7 @@ EXPLAINERS.push(
     "Brandon Moreno": "3027545", "Charles Johnson": "4375156", "Joe Pyfer": "4684135", "Bo Nickal": "5061870",
     // Nov 12: Saudi card, from espn.com/mma/fighter/_/id profile URLs
     "Israel Adesanya": "4285679", "Shara Magomedov": "4421784", "Yaroslav Amosov": "4275020",
-    "Kyler Phillips": "4237015", "Ethyn Ewing": "4917037", "Steve Garcia": "3023804"
+    "Kyler Phillips": "4237015", "Ethyn Ewing": "4917037", "Steve Garcia": "3023804", "Roman Kopylov": "4300149"
   };
   Object.keys(RAW).forEach(n => { ESPN_IDS[norm(n)] = RAW[n]; });
 })();
