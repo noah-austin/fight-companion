@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "December 3, 2026";
+const ANALYSIS_STAMP = "December 6, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -154,19 +154,19 @@ Object.assign(FIGHTERS, {
       "Big reach advantage: 80 inches to Kopylov's 75",
       "Some of the best striking technique in UFC history"],
     weaknesses: ["Lost four straight, the last by knockout", "Five losses in his last six fights"],
-    history: "Born in Nigeria and raised in New Zealand, he ruled the middleweight division for years and beat Alex Pereira to win back the belt in 2023. Since then he's lost to Sean Strickland, Dricus du Plessis, Nassourdine Imavov and, in March, Joe Pyfer. This fight may decide how long he keeps going." },
+    history: "Born in Nigeria and raised in New Zealand, he ruled the middleweight division for years and beat Alex Pereira to win back the belt in 2023. Since then he's lost to Sean Strickland, Dricus du Plessis, Nassourdine Imavov and, in March, Joe Pyfer. On Dec 5 in Riyadh he lost a decision to short-notice replacement Roman Kopylov — five losses in a row." },
   ianmachadogarry: { name: "Ian Machado Garry", nick: "The Future", country: "Ireland", style: "Long, quick counter-striker", strengths: [
       "Fought for the welterweight title in August",
       "Fast, accurate striking from range",
       "Ranked near the top of the division"],
     weaknesses: ["Lost a decision to Islam Makhachev at UFC 330", "Facing a top-level wrestler"],
-    history: "An Irish welterweight who climbed fast and earned a title shot against Islam Makhachev at UFC 330 in August, losing on the cards. This is his first fight back, against one of the best wrestlers outside the UFC's top tier." },
+    history: "An Irish welterweight who climbed fast and earned a title shot against Islam Makhachev at UFC 330 in August, losing on the cards. In his first fight back, on Dec 5 in Riyadh, he stuffed Yaroslav Amosov's wrestling and stopped him in round four." },
   yaroslavamosov: { name: "Yaroslav Amosov", nick: "", age: 33, country: "Ukraine", style: "Suffocating wrestler and grappler", strengths: [
       "30-1 — one loss in his entire career",
       "Former Bellator welterweight champion",
       "Submitted his last opponent at UFC 328 in May"],
     weaknesses: ["Only loss was a knockout, to Jason Jackson in 2023", "Has never faced a UFC striker this good"],
-    history: "A Ukrainian former Bellator welterweight champion who stepped away from MMA to help defend his country, then came back and kept winning. He's 2-0 in the UFC, most recently with a submission at UFC 328. Beating Garry would make him a contender." },
+    history: "A Ukrainian former Bellator welterweight champion who stepped away from MMA to help defend his country, then came back and kept winning. He's 2-0 in the UFC, most recently with a submission at UFC 328. On Dec 5 he was stopped by Ian Machado Garry in round four — his first UFC loss." },
   kylerphillips: { name: "Kyler Phillips", ht: 68, reach: 72, nick: "The Matrix", country: "USA", style: "Creative, flashy striker with good grappling", strengths: [
       "Beat Song Yadong in 2021 — talent was never the question",
       "Three-inch reach edge",
@@ -184,7 +184,7 @@ Object.assign(FIGHTERS, {
       "Knocked out Ateba Gautier in round one in October",
       "Two straight wins"],
     weaknesses: ["Took the fight on two days' notice", "Gives up four inches of height and five of reach"],
-    history: "A Russian middleweight with heavy hands. After losses to Paulo Costa and Gregory Rodrigues in 2025, he beat Marco Tulio in May and then flattened highly touted Ateba Gautier at UFC 332 in October. Now he gets the biggest fight of his life on two days' notice." },
+    history: "A Russian middleweight with heavy hands. After losses to Paulo Costa and Gregory Rodrigues in 2025, he beat Marco Tulio in May and then flattened highly touted Ateba Gautier at UFC 332 in October. Then, on a few days' notice, he beat Israel Adesanya by unanimous decision in Riyadh on Dec 5 — the biggest win of his career." },
 });
 
 /* ============ MATCHUP NOTES — main-card fights on current cards ============ */
@@ -193,7 +193,7 @@ Object.assign(MATCHUPS, {
     note: "For the BMF belt — not a division title, but a badge for the sport's most exciting fighters. Oliveira is a former lightweight champion and one of the greatest submission artists ever. Lopes is an aggressive featherweight contender who loves to scramble and throw. Neither man plays it safe, so expect action from the opening bell." },
   "alexpereira|sergeipavlovich": { odds: "Pavlovich -205, Pereira +170 — Pereira opened a slight underdog and the gap has grown",
     note: "Alex Pereira, former champion at middleweight and light heavyweight, tries the big boys against one of heavyweight's hardest punchers. Pavlovich is bigger and fires heavy overhands; Pereira's left hook has flattened champions. Whoever lands clean first probably wins." },
-  "brandonmoreno|charlesjohnson": { odds: "Lines not posted at write-up time",
+  "brandonmoreno|charlesjohnson": { odds: "Moreno -205, Johnson +170",
     note: "Former flyweight champion Brandon Moreno, back in the win column after a split decision in September, against Charles Johnson, a busy switch-stance striker. Moreno's experience and boxing are the edge, but he's lost two of his last three." },
   "ianmachadogarry|yaroslavamosov": { odds: "Garry -190, Amosov +160",
     note: "Slick striker vs suffocating wrestler. Garry is long, quick and likes to pick opponents apart from the outside. Amosov, the former Bellator champion, has lost once in 31 fights and wants to take Garry down and grind. If Garry keeps it standing, he's the favorite for a reason; if Amosov gets his hands on him early, this could get ugly for the Irishman." },
@@ -212,7 +212,7 @@ Object.assign(MATCHUPS, {
 /* ============ EVENT META — which fights are the main card ============ */
 EVENT_META.push(
   { match: ["adesanya vs. magomedov", "adesanya vs magomedov", "adesanya vs. kopylov", "adesanya vs kopylov"], titles: "",
-    note: "Dec 5 in Riyadh, Saudi Arabia — a daytime card for US fans on Paramount+. <b>Late change:</b> Shara Magomedov pulled out sick two days before the fight, so former two-time middleweight champion Israel Adesanya, on a four-fight losing streak, now faces Russian knockout artist Roman Kopylov on short notice. In the co-main, Ian Machado Garry — back after his title loss to Islam Makhachev — meets former Bellator welterweight champion Yaroslav Amosov.",
+    note: "<b>Roman Kopylov beat Israel Adesanya by unanimous decision</b> (49-46, 48-47, 48-47) — on a few days' notice, after Shara Magomedov pulled out sick. It's Adesanya's fifth straight loss. In the co-main, <b>Ian Machado Garry stopped Yaroslav Amosov in round four</b>, hurting him with a kick to the body and finishing with punches at 3:48 — only the second loss of Amosov's career. Also on the main card: Mairon Santos knocked out unbeaten Akbar Abdullaev in round two.",
     mainCard: ["israeladesanya|romankopylov", "ianmachadogarry|yaroslavamosov"] },
   { match: ["ufc 335", "oliveira vs. lopes", "oliveira vs lopes"], titles: "",
     note: "Dec 12 at T-Mobile Arena, Las Vegas — free on Paramount+, no pay-per-view. Charles Oliveira defends the BMF belt (a just-for-fun title for the sport's most exciting fighters) against Diego Lopes, and former two-division champ Alex Pereira takes on heavyweight slugger Sergei Pavlovich. Also on the main card: Brandon Moreno vs Charles Johnson and bantamweights Kyler Phillips vs Ethyn Ewing. (Joe Pyfer vs Bo Nickal was moved off this card to a February event in Cleveland.)",
@@ -229,10 +229,6 @@ EVENT_META.push(
 (function () {
   const F = (weight, n1, r1, n2, r2) => ({ weight, f1: { name: n1, record: r1, winner: false }, f2: { name: n2, record: r2, winner: false }, done: false, live: false });
   FALLBACK_EVENTS.push(
-    { name: "UFC Fight Night: Adesanya vs. Kopylov", date: "2026-12-05T18:00Z", venue: "Riyadh, Saudi Arabia", fights: [
-      F("Middleweight", "Israel Adesanya", "24-6-0", "Roman Kopylov", "16-5-0"),
-      F("Welterweight", "Ian Machado Garry", "", "Yaroslav Amosov", "30-1-0")
-    ]},
     { name: "UFC 335: Oliveira vs. Lopes", date: "2026-12-13T02:00Z", venue: "T-Mobile Arena, Las Vegas", fights: [
       F("Lightweight", "Charles Oliveira", "", "Diego Lopes", ""),
       F("Heavyweight", "Alex Pereira", "", "Sergei Pavlovich", ""),
@@ -264,8 +260,8 @@ DIVISIONS.men = [
     story: "Strickland handed the previously-unbeatable Chimaev his first loss. <b>The rematch has cooled off.</b> Strickland's line is that Chimaev has to earn it — “go get a couple W's and I'll see you again” — and Chimaev has taken the hint, now hinting at a fight with #5 Caio Borralho instead. Strickland is eyeing a December return. Meanwhile Gregory 'RoboCop' Rodrigues crashed the contender line by <b>out-striking #6 Anthony Hernandez over five rounds</b> in Sacramento, his fourth straight win." },
   { name: "Welterweight", weight: "170 lb", champ: { name: "Islam Makhachev", record: "29-1", country: "Russia" },
     beltFacts: "Won it in Nov 2025 by dominating Jack Della Maddalena, then <b>beat Ian Machado Garry at UFC 330 (Aug 15) for his first defense — his 17th straight UFC win, breaking Anderson Silva's all-time record</b>.",
-    top5: [{ rank: 1, name: "Ian Machado Garry", record: "17-2" }, { rank: 2, name: "Carlos Prates", record: "24-7" }, { rank: 3, name: "Michael Morales", record: "19-0" }, { rank: 4, name: "Jack Della Maddalena", record: "18-4" }, { rank: 5, name: "Gabriel Bonfim", record: "17-1" }],
-    story: "Makhachev out-pointed Garry to own the record books outright. Who's next? <b>He named Carlos Prates as 'the most deserving guy'</b> and dismissed unbeaten Michael Morales over inactivity (the two nearly brawled in the crowd at UFC 330). Prates has since signed a new eight-fight contract and says <b>the UFC promised him the title shot next</b>; he's pushing for UFC 334 at Madison Square Garden in November, but nothing is signed. Makhachev has also mused that welterweights 'are stronger and hit harder' — fueling talk of an eventual lightweight return and the dream Topuria superfight." },
+    top5: [{ rank: 1, name: "Ian Machado Garry", record: "18-2" }, { rank: 2, name: "Carlos Prates", record: "24-7" }, { rank: 3, name: "Michael Morales", record: "19-0" }, { rank: 4, name: "Jack Della Maddalena", record: "18-4" }, { rank: 5, name: "Gabriel Bonfim", record: "17-1" }],
+    story: "Makhachev out-pointed Garry at UFC 330 to own the record books outright, but he isn't available again until after Ramadan — so the UFC created an <b>interim belt: Carlos Prates vs unbeaten Michael Morales at UFC 336 (Jan 30, Toronto)</b>, with the winner getting Makhachev next. Meanwhile <b>Garry bounced back by stopping Yaroslav Amosov</b> in round four in Riyadh on Dec 5 and says he'll fight anyone. Makhachev has also mused about a return to lightweight and the dream Topuria superfight." },
   { name: "Lightweight", weight: "155 lb", champ: { name: "Justin Gaethje", record: "28-5", country: "USA" },
     beltFacts: "At 37, won the interim belt in Jan 2026 (beat Paddy Pimblett), then <b>upset Ilia Topuria by TKO at the June White House card</b> to become undisputed champ. <b>0 defenses.</b>",
     top5: [{ rank: 1, name: "Ilia Topuria", record: "17-1" }, { rank: 2, name: "Arman Tsarukyan", record: "24-3" }, { rank: 3, name: "Charles Oliveira", record: "37-11" }, { rank: 4, name: "Max Holloway", record: "28-9" }, { rank: 5, name: "Paddy Pimblett", record: "24-4" }],
@@ -293,9 +289,9 @@ STORYLINES.push(
     "Same night: Argentina's <b>Kevin Vallejos beat ex-champ Aljamain Sterling</b> to stay unbeaten in the UFC, and <b>Brian Ortega retired</b> after losing a decision to Dan Hooker."] },
   { em: "🐐", title: "Makhachev owns the record books", body: [
     "At UFC 330 Islam Makhachev out-pointed Ian Machado Garry for his first welterweight defense and his <b>17th straight UFC win — breaking Anderson Silva's all-time record</b> (16) that stood for 14 years. He named <b>Carlos Prates</b> as the most deserving next challenger, waved off unbeaten Michael Morales, and hinted he misses lightweight — where a Topuria superfight still lurks."] },
-  { em: "🏆", title: "UFC 334: both champs hold on — and Wonderboy says goodbye", body: [
-    "<b>Ciryl Gane survived an early onslaught from Josh Hokit</b> and won 48-47 on all three cards, setting a UFC heavyweight record with 237 significant strikes in his first title defense. In the co-main, <b>Kayla Harrison submitted Amanda Nunes</b> in round four — a statement win over the greatest women's fighter ever.",
-    "On the prelims, <b>Stephen \"Wonderboy\" Thompson</b>, 43, ended a 14-year UFC run the way it began: with a kick to the head. He knocked out Charles Radtke with a spinning kick in round three, then retired to spend time with his baby daughter."] },
+  { em: "🌍", title: "Riyadh: Adesanya's skid hits five, Garry bounces back", body: [
+    "Shara Magomedov pulled out sick two days before the fight, and late replacement <b>Roman Kopylov beat Israel Adesanya on the scorecards</b>. It's five straight losses for the former two-time middleweight champion, and the retirement questions are getting louder.",
+    "In the co-main, <b>Ian Machado Garry stopped former Bellator champ Yaroslav Amosov</b> in round four — a statement in his first fight since losing to Islam Makhachev. Next up: <b>UFC 335 on Dec 12</b>, with Charles Oliveira vs Diego Lopes for the BMF belt and Alex Pereira vs Sergei Pavlovich."] },
   { em: "👑", title: "Heavyweight has a new king: Ciryl Gane", body: [
     "Tom Aspinall gave up the heavyweight belt in September — the eye injury from his October 2025 fight with Gane never fully healed. After first saying Gane would have to fight for the vacant title, the UFC simply <b>promoted Gane to undisputed champion</b>.",
     "He passed his first test at UFC 334, edging unbeaten wrestler <b>Josh Hokit</b> on all three cards after getting hurt early. Next challengers to watch: the winner of <b>Alex Pereira vs Sergei Pavlovich</b> (Dec 12)."] },
