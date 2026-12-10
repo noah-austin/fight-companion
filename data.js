@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "December 6, 2026";
+const ANALYSIS_STAMP = "December 10, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -189,15 +189,15 @@ Object.assign(FIGHTERS, {
 
 /* ============ MATCHUP NOTES — main-card fights on current cards ============ */
 Object.assign(MATCHUPS, {
-  "charlesoliveira|diegolopes": { odds: "Oliveira -155, Lopes +130",
+  "charlesoliveira|diegolopes": { odds: "Oliveira -154, Lopes +120 — Oliveira is still on despite fight-week worries about a cut and a dental repair",
     note: "For the BMF belt — not a division title, but a badge for the sport's most exciting fighters. Oliveira is a former lightweight champion and one of the greatest submission artists ever. Lopes is an aggressive featherweight contender who loves to scramble and throw. Neither man plays it safe, so expect action from the opening bell." },
-  "alexpereira|sergeipavlovich": { odds: "Pavlovich -205, Pereira +170 — Pereira opened a slight underdog and the gap has grown",
+  "alexpereira|sergeipavlovich": { odds: "Pavlovich -198, Pereira +164 — Pereira opened a slight underdog and the gap has grown",
     note: "Alex Pereira, former champion at middleweight and light heavyweight, tries the big boys against one of heavyweight's hardest punchers. Pavlovich is bigger and fires heavy overhands; Pereira's left hook has flattened champions. Whoever lands clean first probably wins." },
-  "brandonmoreno|charlesjohnson": { odds: "Moreno -205, Johnson +170",
+  "brandonmoreno|charlesjohnson": { odds: "Moreno -238, Johnson +195",
     note: "Former flyweight champion Brandon Moreno, back in the win column after a split decision in September, against Charles Johnson, a busy switch-stance striker. Moreno's experience and boxing are the edge, but he's lost two of his last three." },
   "ianmachadogarry|yaroslavamosov": { odds: "Garry -190, Amosov +160",
     note: "Slick striker vs suffocating wrestler. Garry is long, quick and likes to pick opponents apart from the outside. Amosov, the former Bellator champion, has lost once in 31 fights and wants to take Garry down and grind. If Garry keeps it standing, he's the favorite for a reason; if Amosov gets his hands on him early, this could get ugly for the Irishman." },
-  "ethynewing|kylerphillips": { odds: "Lines not posted at write-up time",
+  "ethynewing|kylerphillips": { odds: "Ewing -278, Phillips +225 — the rising prospect is a big favorite",
     note: "A rising knockout artist against a skilled veteran who needs a win. Ewing has won 10 in a row, eight of his wins by knockout, and took his UFC debut on two days' notice. Phillips is a slick, creative striker who once beat Song Yadong, but he's lost three straight. Ewing's power vs Phillips's experience and three-inch reach edge." },
   "stevegarcia|yairrodriguez": { odds: "Lines not posted at write-up time",
     note: "Two ranked-level featherweights, both 34, who both like to fight. Rodriguez is a creative, kick-heavy striker and a former interim champion. Garcia is a tall, high-pressure southpaw who won seven straight before Diego Lopes stopped him in June. The winner jumps back into the featherweight conversation." },
