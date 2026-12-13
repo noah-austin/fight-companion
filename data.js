@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "December 10, 2026";
+const ANALYSIS_STAMP = "December 13, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -118,37 +118,37 @@ Object.assign(FIGHTERS, {
       "Former lightweight champion and current BMF titleholder",
       "Dominated Max Holloway 50-45 on every card in March"],
     weaknesses: ["Can be hurt early on the feet", "Gives up an inch of height"],
-    history: "A Brazilian former lightweight champion and one of the most exciting finishers in UFC history. In March he beat Max Holloway on all three cards at UFC 326 to win the BMF belt — the first man to hold both that and the undisputed lightweight title. Now he defends it against another aggressive Brazilian." },
+    history: "A Brazilian former lightweight champion and one of the most exciting finishers in UFC history. In March he beat Max Holloway on all three cards at UFC 326 to win the BMF belt — the first man to hold both that and the undisputed lightweight title. Now he defends it against another aggressive Brazilian. On Dec 12 at UFC 335 he was knocked out by Lopes in 58 seconds and lost the BMF belt." },
   diegolopes: { name: "Diego Lopes", ht: 71, reach: 72, nick: "", style: "Aggressive all-rounder — wild striking and slick submissions", strengths: [
       "Always pushing forward; never in a dull fight",
       "Dangerous jiu-jitsu off his back and in scrambles",
       "TKO'd Steve Garcia in round two on the White House card in June"],
     weaknesses: ["Lost twice to Alexander Volkanovski for the featherweight title", "Moving up to 155 against a bigger, more experienced grappler"],
-    history: "A featherweight contender who fought Alexander Volkanovski for the title twice — in April 2025 and again at UFC 325 in January — and lost both on the cards. He bounced back by stopping Steve Garcia at the White House card in June. Now he moves up to lightweight for the BMF belt." },
+    history: "A featherweight contender who fought Alexander Volkanovski for the title twice — in April 2025 and again at UFC 325 in January — and lost both on the cards. He bounced back by stopping Steve Garcia at the White House card in June. Now he moves up to lightweight for the BMF belt. On Dec 12 he did it in style: a left hook knocked out Oliveira in 58 seconds, and the BMF belt is his." },
   alexpereira: { name: "Alex Pereira", ht: 76, reach: 79, nick: "Poatan", country: "Brazil", style: "Kickboxing knockout artist — left hook and leg kicks", strengths: [
       "One of the hardest one-punch knockouts in the sport",
       "Former champion at middleweight and light heavyweight",
       "Calm under fire; fights like a veteran kickboxer"],
     weaknesses: ["Knocked out by Ciryl Gane in his heavyweight debut in June", "Gives up five inches of reach to Pavlovich"],
-    history: "A Brazilian former kickboxing champion who won UFC titles at middleweight and light heavyweight. He moved up to heavyweight for an interim title fight with Ciryl Gane at UFC Freedom 250 in June and was knocked out. This is his second try at the big boys." },
+    history: "A Brazilian former kickboxing champion who won UFC titles at middleweight and light heavyweight. He moved up to heavyweight for an interim title fight with Ciryl Gane at UFC Freedom 250 in June and was knocked out. This is his second try at the big boys. At UFC 335 on Dec 12 he got his first heavyweight win, knocking out Pavlovich in round two." },
   sergeipavlovich: { name: "Sergei Pavlovich", ht: 75, reach: 84, nick: "", country: "Russia", style: "Heavy-handed pressure puncher", strengths: [
       "Huge 84-inch reach",
       "Frightening power — knocked out Tallison Teixeira in 39 seconds in May",
       "Ranked in the heavyweight top five"],
     weaknesses: ["Facing a former two-division champion with real counter power"],
-    history: "A Russian heavyweight known for finishing people fast. He's 21-3 and knocked out Tallison Teixeira in 39 seconds in Macau in May. A win over a former two-division champion would put him back near the front of the title line." },
+    history: "A Russian heavyweight known for finishing people fast. He's 21-3 and knocked out Tallison Teixeira in 39 seconds in Macau in May. A win over a former two-division champion would put him back near the front of the title line. At UFC 335 on Dec 12 he was knocked out by Pereira in round two." },
   brandonmoreno: { name: "Brandon Moreno", ht: 67, reach: 70, nick: "The Assassin Baby", age: 32, country: "Mexico", style: "Well-rounded veteran — good boxing, scrappy grappling", strengths: [
       "Former flyweight champion — the first Mexican-born UFC champ",
       "Huge experience in five-round title fights",
       "Back in the win column after a split decision in September"],
     weaknesses: ["Lost two of his last three, including a knockout loss to Tatsuro Taira", "Has taken a lot of damage over a long career"],
-    history: "A Mexican flyweight who won the UFC title from Deiveson Figueiredo in 2021 and lost it to Alexandre Pantoja in 2023. After losses to Tatsuro Taira and Lone'er Kavanagh, he edged Joseph Morales on the Noche UFC card in September." },
+    history: "A Mexican flyweight who won the UFC title from Deiveson Figueiredo in 2021 and lost it to Alexandre Pantoja in 2023. After losses to Tatsuro Taira and Lone'er Kavanagh, he edged Joseph Morales on the Noche UFC card in September. At UFC 335 he out-pointed Johnson 29-28 on all three cards." },
   charlesjohnson: { name: "Charles Johnson", ht: 69, reach: 70, nick: "InnerG", country: "USA", style: "Busy switch-stance striker", strengths: [
       "Volume striker who switches stances to confuse opponents",
       "Former LFA flyweight champion",
       "Taller than Moreno"],
     weaknesses: ["Submitted by Asu Almabayev in June", "Big step up in competition"],
-    history: "An American flyweight who won the LFA title before joining the UFC. His 2026 has been mixed, with losses to Alex Perez in January and Asu Almabayev in June. A win over a former champion would be the biggest of his career." },
+    history: "An American flyweight who won the LFA title before joining the UFC. His 2026 has been mixed, with losses to Alex Perez in January and Asu Almabayev in June. A win over a former champion would be the biggest of his career. He lost a close decision to Moreno at UFC 335." },
   israeladesanya: { name: "Israel Adesanya", ht: 76, reach: 80, nick: "The Last Stylebender", country: "New Zealand", style: "Elite kickboxer — long, precise and hard to hit", strengths: [
       "Two-time middleweight champion",
       "Big reach advantage: 80 inches to Kopylov's 75",
@@ -172,13 +172,13 @@ Object.assign(FIGHTERS, {
       "Three-inch reach edge",
       "Experienced: 10 UFC fights"],
     weaknesses: ["Lost three straight, most recently to Charles Jourdain in April"],
-    history: "An American bantamweight from the MMA Lab who looked like a future contender after beating Song Yadong in 2021, but he's lost his last three, including decisions to Vinicius Oliveira and Charles Jourdain. He needs this one badly." },
+    history: "An American bantamweight from the MMA Lab who looked like a future contender after beating Song Yadong in 2021, but he's lost his last three, including decisions to Vinicius Oliveira and Charles Jourdain. He needs this one badly. He lost a decision to Ewing at UFC 335 — four straight losses." },
   ethynewing: { name: "Ethyn Ewing", ht: 68, reach: 69, nick: "The Professor Finesser", country: "USA", style: "Knockout puncher with sharp timing", strengths: [
       "10-fight win streak",
       "Eight knockouts in 10 wins",
       "Took his UFC debut on 48 hours' notice and won"],
     weaknesses: ["Only two UFC fights", "First time on a numbered-event main card"],
-    history: "A young American bantamweight who won a regional title, then took a UFC debut against Malcolm Wellmaker on two days' notice at UFC 322 and won. He knocked out Rafael Estevam in round three in April. A win over a name like Phillips would push him toward the rankings." },
+    history: "A young American bantamweight who won a regional title, then took a UFC debut against Malcolm Wellmaker on two days' notice at UFC 322 and won. He knocked out Rafael Estevam in round three in April. A win over a name like Phillips would push him toward the rankings. He beat Phillips by decision at UFC 335 to go 3-0 in the UFC." },
   romankopylov: { name: "Roman Kopylov", ht: 72, reach: 75, nick: "", country: "Russia", style: "Southpaw power puncher", strengths: [
       "13 knockouts in 16 wins",
       "Knocked out Ateba Gautier in round one in October",
@@ -215,7 +215,7 @@ EVENT_META.push(
     note: "<b>Roman Kopylov beat Israel Adesanya by unanimous decision</b> (49-46, 48-47, 48-47) — on a few days' notice, after Shara Magomedov pulled out sick. It's Adesanya's fifth straight loss. In the co-main, <b>Ian Machado Garry stopped Yaroslav Amosov in round four</b>, hurting him with a kick to the body and finishing with punches at 3:48 — only the second loss of Amosov's career. Also on the main card: Mairon Santos knocked out unbeaten Akbar Abdullaev in round two.",
     mainCard: ["israeladesanya|romankopylov", "ianmachadogarry|yaroslavamosov"] },
   { match: ["ufc 335", "oliveira vs. lopes", "oliveira vs lopes"], titles: "",
-    note: "Dec 12 at T-Mobile Arena, Las Vegas — free on Paramount+, no pay-per-view. Charles Oliveira defends the BMF belt (a just-for-fun title for the sport's most exciting fighters) against Diego Lopes, and former two-division champ Alex Pereira takes on heavyweight slugger Sergei Pavlovich. Also on the main card: Brandon Moreno vs Charles Johnson and bantamweights Kyler Phillips vs Ethyn Ewing. (Joe Pyfer vs Bo Nickal was moved off this card to a February event in Cleveland.)",
+    note: "<b>Diego Lopes knocked out Charles Oliveira in 58 seconds</b> with a left hook to win the BMF belt in his lightweight debut. In the co-main, <b>Alex Pereira knocked out Sergei Pavlovich in round two</b> — his first heavyweight win, six months after losing to Ciryl Gane. Brandon Moreno edged Charles Johnson 29-28 on all three cards, and unbeaten-in-the-UFC Ethyn Ewing out-pointed Kyler Phillips.",
     mainCard: ["charlesoliveira|diegolopes", "alexpereira|sergeipavlovich", "brandonmoreno|charlesjohnson", "ethynewing|kylerphillips"] },
   { match: ["rodriguez vs. garcia", "rodriguez vs garcia", "ufc dallas"], titles: "",
     note: "Jan 16 at American Airlines Center in Dallas — the first UFC card of 2027, on Paramount+. Former interim featherweight champion Yair Rodriguez returns against Steve Garcia, whose seven-fight winning streak was snapped by Diego Lopes in June. Roberto Soldic vs Daniel Rodriguez is the co-main. Full breakdowns closer to the date.",
@@ -229,12 +229,6 @@ EVENT_META.push(
 (function () {
   const F = (weight, n1, r1, n2, r2) => ({ weight, f1: { name: n1, record: r1, winner: false }, f2: { name: n2, record: r2, winner: false }, done: false, live: false });
   FALLBACK_EVENTS.push(
-    { name: "UFC 335: Oliveira vs. Lopes", date: "2026-12-13T02:00Z", venue: "T-Mobile Arena, Las Vegas", fights: [
-      F("Lightweight", "Charles Oliveira", "", "Diego Lopes", ""),
-      F("Heavyweight", "Alex Pereira", "", "Sergei Pavlovich", ""),
-      F("Flyweight", "Brandon Moreno", "", "Charles Johnson", ""),
-      F("Bantamweight", "Kyler Phillips", "", "Ethyn Ewing", "")
-    ]},
     { name: "UFC Fight Night: Rodriguez vs. Garcia", date: "2027-01-17T01:00Z", venue: "American Airlines Center, Dallas", fights: [
       F("Featherweight", "Yair Rodriguez", "", "Steve Garcia", "19-6-0")
     ]},
@@ -248,11 +242,11 @@ EVENT_META.push(
 DIVISIONS.men = [
   { name: "Heavyweight", weight: "265 lb", champ: { name: "Ciryl Gane", record: "15-2", country: "France" },
     beltFacts: "<b>Ciryl Gane, promoted to undisputed champion</b> in September after Tom Aspinall gave up the belt — the eye injury from their October 2025 fight (an accidental eye poke, ruled a no contest) never healed after multiple surgeries. Gane had won the interim belt by stopping Alex Pereira at the White House in June. <b>First defense done: he edged Josh Hokit 48-47 on all three cards at UFC 334 (Nov 14).</b>",
-    top5: [{ rank: 1, name: "Tom Aspinall", record: "15-3" }, { rank: 2, name: "Alexander Volkov", record: "41-11" }, { rank: 3, name: "Alex Pereira", record: "13-4" }, { rank: 4, name: "Sergei Pavlovich", record: "21-3" }, { rank: 5, name: "Josh Hokit", record: "10-1" }],
-    story: "Dana White first said Gane would have to win the vacant belt in a fight, then the UFC reversed course and simply named him champion. He proved it at UFC 334, surviving an early storm from <b>Josh Hokit</b> and out-working him over five rounds — a record 237 significant strikes. Aspinall says he isn't retiring and hopes to return in 2027. Next in the division: <b>Alex Pereira vs Sergei Pavlovich at UFC 335 on Dec 12</b>, and Johnny Walker is suddenly a name after two straight finishes." },
+    top5: [{ rank: 1, name: "Tom Aspinall", record: "15-3" }, { rank: 2, name: "Alexander Volkov", record: "41-11" }, { rank: 3, name: "Alex Pereira", record: "14-4" }, { rank: 4, name: "Sergei Pavlovich", record: "21-4" }, { rank: 5, name: "Josh Hokit", record: "10-1" }],
+    story: "Dana White first said Gane would have to win the vacant belt in a fight, then the UFC reversed course and simply named him champion. He proved it at UFC 334, surviving an early storm from <b>Josh Hokit</b> and out-working him over five rounds — a record 237 significant strikes. Aspinall says he isn't retiring and hopes to return in 2027. And the division just got more interesting: <b>Alex Pereira knocked out Sergei Pavlovich in round two at UFC 335</b> — a rematch with Gane, who beat him in June, is now a real possibility. Johnny Walker is also a name after two straight finishes." },
   { name: "Light Heavyweight", weight: "205 lb", champ: { name: "Carlos Ulberg", record: "15-1", country: "New Zealand" },
     beltFacts: "Won the <b>vacant</b> belt in April 2026 with a first-round KO of Jiří Procházka — but <b>tore his ACL in that fight and is out until 2027</b>. <b>0 defenses.</b>",
-    top5: [{ rank: 1, name: "Magomed Ankalaev", record: "20-2-1" }, { rank: 2, name: "Navajo Stirling", record: "12-0" }, { rank: 3, name: "Jiří Procházka", record: "32-7-1" }, { rank: 4, name: "Alex Pereira", record: "13-4" }, { rank: 5, name: "Khalil Rountree Jr.", record: "15-7" }],
+    top5: [{ rank: 1, name: "Magomed Ankalaev", record: "20-2-1" }, { rank: 2, name: "Navajo Stirling", record: "12-0" }, { rank: 3, name: "Jiří Procházka", record: "32-7-1" }, { rank: 4, name: "Alex Pereira", record: "14-4" }, { rank: 5, name: "Khalil Rountree Jr.", record: "15-7" }],
     story: "The division is frozen while Ulberg (who says he's targeting an <b>early-2027 return</b>) heals, and an interim title has been talked about but nothing is booked. The big news: <b>unbeaten Navajo Stirling knocked out Jiří Procházka</b> in round two in Doha on Nov 21 — he jumped to <b>#2</b> in this week's rankings and is now a real title contender. Ankalaev still has the strongest claim on paper; Alex Pereira fights at heavyweight (vs Sergei Pavlovich) at UFC 335." },
   { name: "Middleweight", weight: "185 lb", champ: { name: "Sean Strickland", record: "31-7", country: "USA" },
     beltFacts: "Won it in May 2026 by <b>split decision over Khamzat Chimaev</b> — one of the year's biggest upsets, and his second reign. <b>0 defenses.</b>",
@@ -264,11 +258,11 @@ DIVISIONS.men = [
     story: "Makhachev out-pointed Garry at UFC 330 to own the record books outright, but he isn't available again until after Ramadan — so the UFC created an <b>interim belt: Carlos Prates vs unbeaten Michael Morales at UFC 336 (Jan 30, Toronto)</b>, with the winner getting Makhachev next. Meanwhile <b>Garry bounced back by stopping Yaroslav Amosov</b> in round four in Riyadh on Dec 5 and says he'll fight anyone. Makhachev has also mused about a return to lightweight and the dream Topuria superfight." },
   { name: "Lightweight", weight: "155 lb", champ: { name: "Justin Gaethje", record: "28-5", country: "USA" },
     beltFacts: "At 37, won the interim belt in Jan 2026 (beat Paddy Pimblett), then <b>upset Ilia Topuria by TKO at the June White House card</b> to become undisputed champ. <b>0 defenses.</b>",
-    top5: [{ rank: 1, name: "Ilia Topuria", record: "17-1" }, { rank: 2, name: "Arman Tsarukyan", record: "24-3" }, { rank: 3, name: "Charles Oliveira", record: "37-11" }, { rank: 4, name: "Max Holloway", record: "28-9" }, { rank: 5, name: "Paddy Pimblett", record: "24-4" }],
+    top5: [{ rank: 1, name: "Ilia Topuria", record: "17-1" }, { rank: 2, name: "Arman Tsarukyan", record: "24-3" }, { rank: 3, name: "Charles Oliveira", record: "37-12" }, { rank: 4, name: "Max Holloway", record: "28-9" }, { rank: 5, name: "Paddy Pimblett", record: "24-4" }],
     story: "The feel-good story of the year — the ultimate fan-favorite brawler finally won the big one on the White House lawn. Topuria's camp wants an immediate rematch, but <b>Arman Tsarukyan settled the argument at UFC 331: a first-round knockout of Mauricio Ruffy</b> in a five-round eliminator. He is the clear No. 1 contender, and Gaethje vs Tsarukyan is the fight the UFC is expected to book next." },
   { name: "Featherweight", weight: "145 lb", champ: { name: "Alexander Volkanovski", record: "29-4", country: "Australia" },
     beltFacts: "Regained the vacant belt in April 2025, beat Diego Lopes again in Jan 2026, then <b>knocked out unbeaten Movsar Evloev at UFC 333</b> (Oct 24). <b>2 defenses</b> this reign — one more ties José Aldo's featherweight record.",
-    top5: [{ rank: 1, name: "Movsar Evloev", record: "20-1" }, { rank: 2, name: "Diego Lopes", record: "28-8" }, { rank: 3, name: "Kevin Vallejos", record: "19-1" }, { rank: 4, name: "Lerone Murphy", record: "17-1-1" }, { rank: 5, name: "Jean Silva", record: "18-3" }],
+    top5: [{ rank: 1, name: "Movsar Evloev", record: "20-1" }, { rank: 2, name: "Diego Lopes", record: "29-8" }, { rank: 3, name: "Kevin Vallejos", record: "19-1" }, { rank: 4, name: "Lerone Murphy", record: "17-1-1" }, { rank: 5, name: "Jean Silva", record: "18-3" }],
     story: "<b>Volkanovski, 38, stopped Evloev in round two</b> — the 20-0 wrestler's first loss — and keeps proving the age questions wrong. Who's next is wide open: he has floated a farewell superfight with lightweight champ Justin Gaethje, while Diego Lopes and Lerone Murphy wait at featherweight. New name to know: <b>Kevin Vallejos jumped to #3</b> after beating Aljamain Sterling in Doha, and Yair Rodriguez (now outside the top five) faces Steve Garcia in Dallas on Jan 16." },
   { name: "Bantamweight", weight: "135 lb", champ: { name: "Petr Yan", record: "21-5", country: "Russia" },
     beltFacts: "Regained the belt in Dec 2025 with a decision over Merab Dvalishvili, then <b>beat him again at UFC 333</b> (Oct 24, 48-47 on all three cards) to win their trilogy 2-1. <b>1 defense</b> this reign.",
@@ -284,9 +278,9 @@ P4P.men = [{ name: "Islam Makhachev", record: "29-1" }, { name: "Alexander Volka
 
 /* ============ STORYLINES & UFC 101 ============ */
 STORYLINES.push(
-  { em: "🔥", title: "Navajo Stirling is for real", body: [
-    "Unbeaten light heavyweight <b>Navajo Stirling knocked out former champion Jiří Procházka</b> with a right hand in the last seconds of round two in Doha. He's 12-0 now, and with champion Carlos Ulberg out with a knee injury until 2027, Stirling just put himself in the title conversation.",
-    "Same night: Argentina's <b>Kevin Vallejos beat ex-champ Aljamain Sterling</b> to stay unbeaten in the UFC, and <b>Brian Ortega retired</b> after losing a decision to Dan Hooker."] },
+  { em: "💥", title: "UFC 335: a night of knockouts", body: [
+    "<b>Diego Lopes needed 58 seconds</b> to knock out Charles Oliveira with a left hook and take the BMF belt in his first fight at lightweight. After two decision losses to Alexander Volkanovski at featherweight, Lopes suddenly has options in two divisions.",
+    "<b>Alex Pereira knocked out Sergei Pavlovich</b> in round two for his first heavyweight win — and with champion Ciryl Gane having beaten him in June, a rematch for the belt is the obvious talk. Earlier in the night, Brandon Moreno won a tight decision over Charles Johnson."] },
   { em: "🐐", title: "Makhachev owns the record books", body: [
     "At UFC 330 Islam Makhachev out-pointed Ian Machado Garry for his first welterweight defense and his <b>17th straight UFC win — breaking Anderson Silva's all-time record</b> (16) that stood for 14 years. He named <b>Carlos Prates</b> as the most deserving next challenger, waved off unbeaten Michael Morales, and hinted he misses lightweight — where a Topuria superfight still lurks."] },
   { em: "🌍", title: "Riyadh: Adesanya's skid hits five, Garry bounces back", body: [
