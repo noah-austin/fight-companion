@@ -8,7 +8,7 @@ const ANALYSIS_STAMP = "December 17, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
-  joshuavan: { name: "Joshua Van", nick: "The Fearless", age: 24, country: "Myanmar (fights out of Houston)", style: "High-volume, forward-pressure boxer with elite pace", strengths: [
+  joshuavan: { name: "Joshua Van", ht: 65, reach: 65, nick: "The Fearless", age: 24, country: "Myanmar (fights out of Houston)", style: "High-volume, forward-pressure boxer with elite pace", strengths: [
     "Champion momentum — TKO'd Pantoja for the belt, then broke Tatsuro Taira with a round-5 TKO in his first defense",
     "Six straight wins including Brandon Royval; among the youngest champions in UFC history",
     "Relentless output that drowns opponents late"],
