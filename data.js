@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "December 17, 2026";
+const ANALYSIS_STAMP = "December 20, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -237,7 +237,7 @@ EVENT_META.push(
     { name: "UFC Fight Night: Rodriguez vs. Garcia", date: "2027-01-17T01:00Z", venue: "American Airlines Center, Dallas", fights: [
       F("Featherweight", "Yair Rodriguez", "", "Steve Garcia", "19-6-0")
     ]},
-    { name: "UFC 336: Van vs. Kape", date: "2027-01-31T02:00Z", venue: "Scotiabank Arena, Toronto", fights: [
+    { name: "UFC 336: Van vs. Kape", date: "2027-01-31T01:00Z", venue: "Scotiabank Arena, Toronto", fights: [
       F("Flyweight", "Joshua Van", "18-2-0", "Manel Kape", "23-7-0"),
       F("Welterweight", "Carlos Prates", "", "Michael Morales", "19-0-0")
     ]}
