@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "December 20, 2026";
+const ANALYSIS_STAMP = "December 24, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -137,36 +137,12 @@ Object.assign(FIGHTERS, {
       "Ranked in the heavyweight top five"],
     weaknesses: ["Facing a former two-division champion with real counter power"],
     history: "A Russian heavyweight known for finishing people fast. He's 21-3 and knocked out Tallison Teixeira in 39 seconds in Macau in May. A win over a former two-division champion would put him back near the front of the title line. At UFC 335 on Dec 12 he was knocked out by Pereira in round two." },
-  brandonmoreno: { name: "Brandon Moreno", ht: 67, reach: 70, nick: "The Assassin Baby", age: 32, country: "Mexico", style: "Well-rounded veteran — good boxing, scrappy grappling", strengths: [
-      "Former flyweight champion — the first Mexican-born UFC champ",
-      "Huge experience in five-round title fights",
-      "Back in the win column after a split decision in September"],
-    weaknesses: ["Lost two of his last three, including a knockout loss to Tatsuro Taira", "Has taken a lot of damage over a long career"],
-    history: "A Mexican flyweight who won the UFC title from Deiveson Figueiredo in 2021 and lost it to Alexandre Pantoja in 2023. After losses to Tatsuro Taira and Lone'er Kavanagh, he edged Joseph Morales on the Noche UFC card in September. At UFC 335 he out-pointed Johnson 29-28 on all three cards." },
-  charlesjohnson: { name: "Charles Johnson", ht: 69, reach: 70, nick: "InnerG", country: "USA", style: "Busy switch-stance striker", strengths: [
-      "Volume striker who switches stances to confuse opponents",
-      "Former LFA flyweight champion",
-      "Taller than Moreno"],
-    weaknesses: ["Submitted by Asu Almabayev in June", "Big step up in competition"],
-    history: "An American flyweight who won the LFA title before joining the UFC. His 2026 has been mixed, with losses to Alex Perez in January and Asu Almabayev in June. A win over a former champion would be the biggest of his career. He lost a close decision to Moreno at UFC 335." },
   ianmachadogarry: { name: "Ian Machado Garry", nick: "The Future", country: "Ireland", style: "Long, quick counter-striker", strengths: [
       "Fought for the welterweight title in August",
       "Fast, accurate striking from range",
       "Ranked near the top of the division"],
     weaknesses: ["Lost a decision to Islam Makhachev at UFC 330", "Facing a top-level wrestler"],
     history: "An Irish welterweight who climbed fast and earned a title shot against Islam Makhachev at UFC 330 in August, losing on the cards. In his first fight back, on Dec 5 in Riyadh, he stuffed Yaroslav Amosov's wrestling and stopped him in round four." },
-  kylerphillips: { name: "Kyler Phillips", ht: 68, reach: 72, nick: "The Matrix", country: "USA", style: "Creative, flashy striker with good grappling", strengths: [
-      "Beat Song Yadong in 2021 — talent was never the question",
-      "Three-inch reach edge",
-      "Experienced: 10 UFC fights"],
-    weaknesses: ["Lost three straight, most recently to Charles Jourdain in April"],
-    history: "An American bantamweight from the MMA Lab who looked like a future contender after beating Song Yadong in 2021, but he's lost his last three, including decisions to Vinicius Oliveira and Charles Jourdain. He needs this one badly. He lost a decision to Ewing at UFC 335 — four straight losses." },
-  ethynewing: { name: "Ethyn Ewing", ht: 68, reach: 69, nick: "The Professor Finesser", country: "USA", style: "Knockout puncher with sharp timing", strengths: [
-      "10-fight win streak",
-      "Eight knockouts in 10 wins",
-      "Took his UFC debut on 48 hours' notice and won"],
-    weaknesses: ["Only two UFC fights", "First time on a numbered-event main card"],
-    history: "A young American bantamweight who won a regional title, then took a UFC debut against Malcolm Wellmaker on two days' notice at UFC 322 and won. He knocked out Rafael Estevam in round three in April. A win over a name like Phillips would push him toward the rankings. He beat Phillips by decision at UFC 335 to go 3-0 in the UFC." },
   yairrodriguez: { name: "Yair Rodriguez", ht: 71, reach: 71, nick: "El Pantera", country: "Mexico", style: "Creative, kick-heavy striker — spinning attacks from anywhere", strengths: [
       "Former interim featherweight champion",
       "Huge variety of kicks — dangerous from any angle",
@@ -201,14 +177,6 @@ Object.assign(FIGHTERS, {
 
 /* ============ MATCHUP NOTES — main-card fights on current cards ============ */
 Object.assign(MATCHUPS, {
-  "charlesoliveira|diegolopes": { odds: "Oliveira -154, Lopes +120 — Oliveira is still on despite fight-week worries about a cut and a dental repair",
-    note: "For the BMF belt — not a division title, but a badge for the sport's most exciting fighters. Oliveira is a former lightweight champion and one of the greatest submission artists ever. Lopes is an aggressive featherweight contender who loves to scramble and throw. Neither man plays it safe, so expect action from the opening bell." },
-  "alexpereira|sergeipavlovich": { odds: "Pavlovich -198, Pereira +164 — Pereira opened a slight underdog and the gap has grown",
-    note: "Alex Pereira, former champion at middleweight and light heavyweight, tries the big boys against one of heavyweight's hardest punchers. Pavlovich is bigger and fires heavy overhands; Pereira's left hook has flattened champions. Whoever lands clean first probably wins." },
-  "brandonmoreno|charlesjohnson": { odds: "Moreno -238, Johnson +195",
-    note: "Former flyweight champion Brandon Moreno, back in the win column after a split decision in September, against Charles Johnson, a busy switch-stance striker. Moreno's experience and boxing are the edge, but he's lost two of his last three." },
-  "ethynewing|kylerphillips": { odds: "Ewing -278, Phillips +225 — the rising prospect is a big favorite",
-    note: "A rising knockout artist against a skilled veteran who needs a win. Ewing has won 10 in a row, eight of his wins by knockout, and took his UFC debut on two days' notice. Phillips is a slick, creative striker who once beat Song Yadong, but he's lost three straight. Ewing's power vs Phillips's experience and three-inch reach edge." },
   "stevegarcia|yairrodriguez": { odds: "Rodriguez -130, Garcia +110",
     note: "Two featherweights, both 34, who both like to fight. Rodriguez is a creative, kick-heavy striker and a former interim champion who hasn't fought since April 2025. Garcia is a tall, high-pressure southpaw who won seven straight before Diego Lopes stopped him in June. The winner jumps back into the featherweight conversation." },
   "joshuavan|manelkape": { title: "Flyweight title", odds: "Van -125, Kape +105 — close to a pick 'em",
@@ -219,9 +187,6 @@ Object.assign(MATCHUPS, {
 
 /* ============ EVENT META — which fights are the main card ============ */
 EVENT_META.push(
-  { match: ["ufc 335", "oliveira vs. lopes", "oliveira vs lopes"], titles: "",
-    note: "<b>Diego Lopes knocked out Charles Oliveira in 58 seconds</b> with a left hook to win the BMF belt in his lightweight debut. In the co-main, <b>Alex Pereira knocked out Sergei Pavlovich in round two</b> — his first heavyweight win, six months after losing to Ciryl Gane. Brandon Moreno edged Charles Johnson 29-28 on all three cards, and unbeaten-in-the-UFC Ethyn Ewing out-pointed Kyler Phillips.",
-    mainCard: ["charlesoliveira|diegolopes", "alexpereira|sergeipavlovich", "brandonmoreno|charlesjohnson", "ethynewing|kylerphillips"] },
   { match: ["rodriguez vs. garcia", "rodriguez vs garcia", "ufc dallas"], titles: "",
     note: "Jan 16 at American Airlines Center in Dallas — the first UFC card of 2027, on Paramount+. Former interim featherweight champion Yair Rodriguez returns against Steve Garcia, whose seven-fight winning streak was snapped by Diego Lopes in June. Roberto Soldic vs Daniel Rodriguez is the co-main. Full breakdowns closer to the date.",
     mainCard: ["stevegarcia|yairrodriguez"] },
