@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "December 24, 2026";
+const ANALYSIS_STAMP = "December 27, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -173,6 +173,24 @@ Object.assign(FIGHTERS, {
       "Longest reach of the two: 79 inches"],
     weaknesses: ["Hasn't fought in over a year", "First five-round title fight"],
     history: "An unbeaten welterweight from Ecuador who climbed the rankings with knockouts, capped by a stoppage of Sean Brady at UFC 322 in November 2025. Makhachev waved him off over inactivity; now he can earn the champion's attention the hard way." },
+  seanbrady: { name: "Sean Brady", ht: 70, reach: 72, nick: "", age: 34, country: "USA", style: "Smothering wrestler and submission grappler", strengths: [
+      "Submitted former champion Leon Edwards in 2025",
+      "Beat Joaquin Buckley by decision in May",
+      "Elite top control"],
+    weaknesses: ["Knocked out by Michael Morales in November 2025", "Pulled out of the first booking with Bonfim (staph infection)"],
+    history: "An American welterweight who rose with a guillotine submission of Leon Edwards in March 2025, then was knocked out by unbeaten Michael Morales at UFC 322. He bounced back against Joaquin Buckley at UFC 328 in May. His November fight with Bonfim was scrapped when he got a staph infection; this is the rebooking." },
+  quillansalkilld: { name: "Quillan Salkilld", ht: 72, reach: 75, nick: "", age: 27, country: "Australia", style: "Fast-starting finisher — knockouts and chokes", strengths: [
+      "Perfect 5-0 in the UFC, the last four by first-round finish",
+      "Submitted Mateusz Gamrot in round one in August",
+      "Named ESPN's breakout fighter of the first half of 2026"],
+    weaknesses: ["Only five UFC fights", "First fight against a top-level grappler like Saint Denis"],
+    history: "An Australian lightweight who knocked out his UFC debut opponent in 19 seconds and hasn't slowed down. His last fight was a first-round choke of veteran Mateusz Gamrot in a main event. Now he headlines at home in Sydney." },
+  benoitsaintdenis: { name: "Benoît Saint Denis", ht: 71, reach: 73, nick: "God of War", country: "France", style: "Relentless pressure fighter and submission grappler", strengths: [
+      "17 wins, 11 by submission",
+      "Knocked out Beneil Dariush and Dan Hooker in his last two wins",
+      "Never stops coming forward"],
+    weaknesses: ["Submitted by Paddy Pimblett in July", "Gives up two inches of reach"],
+    history: "A French lightweight who became one of the most exciting lightweights in the UFC. He knocked out Beneil Dariush and Dan Hooker, then was submitted by Paddy Pimblett at UFC 329 in July. He travels to Australia to spoil the hometown party." },
 });
 
 /* ============ MATCHUP NOTES — main-card fights on current cards ============ */
@@ -183,6 +201,10 @@ Object.assign(MATCHUPS, {
     note: "The young champion against the division's most dangerous striker. Van is relentless, throws huge volume and has won his big fights on pressure and cardio. Kape is explosive, with sudden knockout power, and has been calling for this shot for years. If Van drags it into deep water, he keeps the belt; if Kape lands clean early, there's a new champ." },
   "carlosprates|michaelmorales": { title: "Interim welterweight title", odds: "Prates -175, Morales +145",
     note: "Two knockout artists for the right to face Islam Makhachev. Prates is a tall, unorthodox Muay Thai striker who finishes people. Morales is unbeaten at 19-0, patient and powerful. Prates was the man Makhachev himself named as the most deserving challenger; Morales has a perfect record to protect." },
+  "gabrielbonfim|seanbrady": { odds: "Lines not posted at write-up time",
+    note: "Grappler against grappler-striker. Brady is a smothering top-control wrestler with a nasty guillotine — he submitted Leon Edwards. Bonfim is younger, more explosive and dangerous on the feet as well as on the mat. If Brady can drag it into long grappling exchanges, he's favored; if Bonfim keeps it in open space, his speed and power are the difference." },
+  "benoitsaintdenis|quillansalkilld": { odds: "Lines not posted at write-up time",
+    note: "A hometown prospect's toughest test. Salkilld is 5-0 in the UFC with four straight first-round finishes, including a first-round submission of Mateusz Gamrot. Saint Denis is a relentless French pressure fighter and grappler with 17 wins, coming off a submission loss to Paddy Pimblett. Expect fireworks from the first bell." },
 });
 
 /* ============ EVENT META — which fights are the main card ============ */
@@ -192,7 +214,13 @@ EVENT_META.push(
     mainCard: ["stevegarcia|yairrodriguez"] },
   { match: ["ufc 336", "van vs. kape", "van vs kape"], titles: "2 title fights",
     note: "Jan 30 at Scotiabank Arena in Toronto. Flyweight champion Joshua Van defends against Manel Kape, and Carlos Prates meets unbeaten Michael Morales for an <b>interim welterweight belt</b> — created because champion Islam Makhachev isn't available until after Ramadan. The winner gets Makhachev next. Full breakdowns closer to the date.",
-    mainCard: ["joshuavan|manelkape", "carlosprates|michaelmorales"] }
+    mainCard: ["joshuavan|manelkape", "carlosprates|michaelmorales"] },
+  { match: ["brady vs. bonfim", "brady vs bonfim", "bonfim vs. brady", "bonfim vs brady"], titles: "",
+    note: "Jan 23 at the Meta APEX in Las Vegas. The welterweight fight that fell apart in November is back on: Sean Brady (out then with a staph infection) against Brazil's Gabriel Bonfim, two contenders who both want a crack at the belt.",
+    mainCard: ["gabrielbonfim|seanbrady"] },
+  { match: ["salkilld vs. saint denis", "salkilld vs saint denis", "salkilld vs. saint-denis", "ufc sydney"], titles: "",
+    note: "Feb 7 in Sydney (Saturday evening in the US). Rising Australian lightweight Quillan Salkilld, unbeaten in the UFC, headlines at home against France's Benoît Saint Denis. Former middleweight champion Robert Whittaker fights Bogdan Guskov in the co-main.",
+    mainCard: ["benoitsaintdenis|quillansalkilld"] }
 );
 
 /* ============ FALLBACK SNAPSHOT (if live feed unreachable) ============ */
@@ -202,9 +230,15 @@ EVENT_META.push(
     { name: "UFC Fight Night: Rodriguez vs. Garcia", date: "2027-01-17T01:00Z", venue: "American Airlines Center, Dallas", fights: [
       F("Featherweight", "Yair Rodriguez", "", "Steve Garcia", "19-6-0")
     ]},
+    { name: "UFC Fight Night: Brady vs. Bonfim", date: "2027-01-24T01:00Z", venue: "Meta APEX, Las Vegas", fights: [
+      F("Welterweight", "Sean Brady", "19-2-0", "Gabriel Bonfim", "")
+    ]},
     { name: "UFC 336: Van vs. Kape", date: "2027-01-31T01:00Z", venue: "Scotiabank Arena, Toronto", fights: [
       F("Flyweight", "Joshua Van", "18-2-0", "Manel Kape", "23-7-0"),
       F("Welterweight", "Carlos Prates", "", "Michael Morales", "19-0-0")
+    ]},
+    { name: "UFC Fight Night: Salkilld vs. Saint Denis", date: "2027-02-07T00:00Z", venue: "Sydney, Australia", fights: [
+      F("Lightweight", "Quillan Salkilld", "13-1-0", "Benoît Saint Denis", "17-4-0")
     ]}
   );
 })();
@@ -337,7 +371,8 @@ EXPLAINERS.push(
     "Brandon Moreno": "3027545", "Charles Johnson": "4375156", "Joe Pyfer": "4684135", "Bo Nickal": "5061870",
     // Nov 12: Saudi card, from espn.com/mma/fighter/_/id profile URLs
     "Israel Adesanya": "4285679", "Shara Magomedov": "4421784", "Yaroslav Amosov": "4275020",
-    "Kyler Phillips": "4237015", "Ethyn Ewing": "4917037", "Steve Garcia": "3023804", "Roman Kopylov": "4300149"
+    "Kyler Phillips": "4237015", "Ethyn Ewing": "4917037", "Steve Garcia": "3023804", "Roman Kopylov": "4300149",
+    "Sean Brady": "4295192", "Quillan Salkilld": "5157667", "Benoît Saint Denis": "4895362"
   };
   Object.keys(RAW).forEach(n => { ESPN_IDS[norm(n)] = RAW[n]; });
 })();
