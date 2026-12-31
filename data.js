@@ -4,7 +4,7 @@
    (FIGHTERS, MATCHUPS, ...) and helpers like norm() are declared in app.js,
    which loads first; the page boots after this file runs.
    ===================================================================== */
-const ANALYSIS_STAMP = "December 27, 2026";
+const ANALYSIS_STAMP = "December 31, 2026";
 
 /* ============ FIGHTER PROFILES — main-card fighters on current cards, plus ranked fighters ============ */
 Object.assign(FIGHTERS, {
@@ -195,13 +195,13 @@ Object.assign(FIGHTERS, {
 
 /* ============ MATCHUP NOTES — main-card fights on current cards ============ */
 Object.assign(MATCHUPS, {
-  "stevegarcia|yairrodriguez": { odds: "Rodriguez -130, Garcia +110",
+  "stevegarcia|yairrodriguez": { odds: "Garcia -133, Rodriguez +115 — Rodriguez opened as the favorite, but the line flipped",
     note: "Two featherweights, both 34, who both like to fight. Rodriguez is a creative, kick-heavy striker and a former interim champion who hasn't fought since April 2025. Garcia is a tall, high-pressure southpaw who won seven straight before Diego Lopes stopped him in June. The winner jumps back into the featherweight conversation." },
   "joshuavan|manelkape": { title: "Flyweight title", odds: "Van -125, Kape +105 — close to a pick 'em",
     note: "The young champion against the division's most dangerous striker. Van is relentless, throws huge volume and has won his big fights on pressure and cardio. Kape is explosive, with sudden knockout power, and has been calling for this shot for years. If Van drags it into deep water, he keeps the belt; if Kape lands clean early, there's a new champ." },
   "carlosprates|michaelmorales": { title: "Interim welterweight title", odds: "Prates -175, Morales +145",
     note: "Two knockout artists for the right to face Islam Makhachev. Prates is a tall, unorthodox Muay Thai striker who finishes people. Morales is unbeaten at 19-0, patient and powerful. Prates was the man Makhachev himself named as the most deserving challenger; Morales has a perfect record to protect." },
-  "gabrielbonfim|seanbrady": { odds: "Lines not posted at write-up time",
+  "gabrielbonfim|seanbrady": { odds: "Bonfim -164, Brady +128 — Bonfim opened at -175",
     note: "Grappler against grappler-striker. Brady is a smothering top-control wrestler with a nasty guillotine — he submitted Leon Edwards. Bonfim is younger, more explosive and dangerous on the feet as well as on the mat. If Brady can drag it into long grappling exchanges, he's favored; if Bonfim keeps it in open space, his speed and power are the difference." },
   "benoitsaintdenis|quillansalkilld": { odds: "Lines not posted at write-up time",
     note: "A hometown prospect's toughest test. Salkilld is 5-0 in the UFC with four straight first-round finishes, including a first-round submission of Mateusz Gamrot. Saint Denis is a relentless French pressure fighter and grappler with 17 wins, coming off a submission loss to Paddy Pimblett. Expect fireworks from the first bell." },
